@@ -5,7 +5,7 @@
 Project proposal for *Large Language Models and Its Applications*, Bar-Ilan University.
 Avital Skop and Roy Turgeman.
 
-**[Read the proposal (PDF)](kitchenai_Proposal.pdf)**
+**[Read the proposal (PDF)](kitchenai_proposal.pdf)**
 
 ## Overview
 
