@@ -1,0 +1,2281 @@
+[
+  {
+    "name": "eggs",
+    "unit": "pcs",
+    "aliases": [
+      "egg",
+      "large eggs",
+      "large egg",
+      "medium eggs",
+      "free-range eggs"
+    ],
+    "flags": [
+      "egg"
+    ],
+    "max_home": 60,
+    "g_per_piece": 50,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "milk",
+    "unit": "ml",
+    "aliases": [
+      "whole milk",
+      "skim milk",
+      "cow milk",
+      "cow's milk",
+      "semi-skimmed milk"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 8000,
+    "g_per_ml": 1.03,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "oat milk",
+    "unit": "ml",
+    "aliases": [
+      "oatmilk"
+    ],
+    "ambiguous": [
+      "gluten-free"
+    ],
+    "max_home": 6000,
+    "g_per_ml": 1.03,
+    "category": "dairy_eggs",
+    "flags": []
+  },
+  {
+    "name": "soy milk",
+    "unit": "ml",
+    "aliases": [
+      "soya milk"
+    ],
+    "max_home": 6000,
+    "g_per_ml": 1.03,
+    "category": "dairy_eggs",
+    "flags": [
+      "soy"
+    ],
+    "ambiguous": []
+  },
+  {
+    "name": "almond milk",
+    "unit": "ml",
+    "aliases": [],
+    "flags": [
+      "nuts",
+      "tree_nut"
+    ],
+    "max_home": 6000,
+    "g_per_ml": 1.03,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "butter",
+    "unit": "g",
+    "aliases": [
+      "unsalted butter",
+      "salted butter"
+    ],
+    "generic": [
+      "stick of butter",
+      "sticks of butter"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.96,
+    "category": "dairy_eggs",
+    "g_per_piece": 113,
+    "ambiguous": []
+  },
+  {
+    "name": "plain yogurt",
+    "unit": "g",
+    "aliases": [
+      "yogurt",
+      "yoghurt",
+      "natural yogurt",
+      "greek yogurt",
+      "plain yoghurt",
+      "greek yoghurt"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 1.03,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "heavy cream",
+    "unit": "ml",
+    "aliases": [
+      "whipping cream",
+      "double cream",
+      "heavy whipping cream"
+    ],
+    "generic": [
+      "cream"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 1.0,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "sour cream",
+    "unit": "g",
+    "aliases": [],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.0,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "cream cheese",
+    "unit": "g",
+    "aliases": [
+      "soft cheese"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.0,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "cheddar cheese",
+    "unit": "g",
+    "aliases": [
+      "cheddar",
+      "grated cheddar",
+      "shredded cheddar"
+    ],
+    "generic": [
+      "cheese",
+      "grated cheese",
+      "shredded cheese"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.45,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "mozzarella",
+    "unit": "g",
+    "aliases": [
+      "mozzarella cheese",
+      "fresh mozzarella",
+      "shredded mozzarella",
+      "grated mozzarella"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.45,
+    "g_per_piece": 125,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "parmesan",
+    "unit": "g",
+    "aliases": [
+      "parmesan cheese",
+      "parmigiano",
+      "parmigiano reggiano",
+      "grated parmesan"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "ambiguous": [
+      "vegetarian"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.4,
+    "category": "dairy_eggs"
+  },
+  {
+    "name": "feta cheese",
+    "unit": "g",
+    "aliases": [
+      "feta"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.5,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "gouda",
+    "unit": "g",
+    "aliases": [
+      "gouda cheese"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.45,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "ricotta",
+    "unit": "g",
+    "aliases": [
+      "ricotta cheese"
+    ],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.0,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "cottage cheese",
+    "unit": "g",
+    "aliases": [],
+    "flags": [
+      "dairy"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.0,
+    "category": "dairy_eggs",
+    "ambiguous": []
+  },
+  {
+    "name": "all-purpose flour",
+    "unit": "g",
+    "aliases": [
+      "flour",
+      "plain flour",
+      "white flour",
+      "wheat flour",
+      "ap flour"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 15000,
+    "g_per_ml": 0.53,
+    "needs_cooking": true,
+    "category": "baking",
+    "ambiguous": []
+  },
+  {
+    "name": "whole wheat flour",
+    "unit": "g",
+    "aliases": [
+      "wholemeal flour",
+      "whole-wheat flour"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 10000,
+    "g_per_ml": 0.51,
+    "needs_cooking": true,
+    "category": "baking",
+    "ambiguous": []
+  },
+  {
+    "name": "sugar",
+    "unit": "g",
+    "aliases": [
+      "white sugar",
+      "granulated sugar",
+      "caster sugar"
+    ],
+    "max_home": 10000,
+    "g_per_ml": 0.85,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "brown sugar",
+    "unit": "g",
+    "aliases": [
+      "light brown sugar",
+      "dark brown sugar"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.9,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "baking powder",
+    "unit": "g",
+    "aliases": [],
+    "max_home": 1000,
+    "g_per_ml": 0.9,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "baking soda",
+    "unit": "g",
+    "aliases": [
+      "bicarbonate of soda",
+      "bicarb soda"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.9,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "dry yeast",
+    "unit": "g",
+    "aliases": [
+      "yeast",
+      "instant yeast",
+      "active dry yeast"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.6,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "vanilla extract",
+    "unit": "ml",
+    "aliases": [
+      "vanilla essence"
+    ],
+    "generic": [
+      "vanilla"
+    ],
+    "max_home": 500,
+    "g_per_ml": 1.0,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cocoa powder",
+    "unit": "g",
+    "aliases": [
+      "unsweetened cocoa",
+      "unsweetened cocoa powder"
+    ],
+    "generic": [
+      "cocoa"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.45,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "dark chocolate",
+    "unit": "g",
+    "aliases": [
+      "dark chocolate chips",
+      "semisweet chocolate",
+      "bittersweet chocolate"
+    ],
+    "generic": [
+      "chocolate",
+      "chocolate chips"
+    ],
+    "ambiguous": [
+      "dairy-free",
+      "peanut-free",
+      "soy-free",
+      "tree-nut-free",
+      "vegan"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.7,
+    "category": "baking",
+    "flags": []
+  },
+  {
+    "name": "cornstarch",
+    "unit": "g",
+    "aliases": [
+      "corn starch",
+      "cornflour"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.55,
+    "seasoning": true,
+    "category": "baking",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "breadcrumbs",
+    "unit": "g",
+    "aliases": [
+      "bread crumbs",
+      "panko"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.45,
+    "category": "baking",
+    "ambiguous": []
+  },
+  {
+    "name": "rolled oats",
+    "unit": "g",
+    "aliases": [
+      "oats",
+      "oatmeal",
+      "porridge oats",
+      "old-fashioned oats",
+      "quick oats"
+    ],
+    "ambiguous": [
+      "gluten-free"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.4,
+    "category": "grains",
+    "flags": []
+  },
+  {
+    "name": "bread",
+    "unit": "pcs",
+    "aliases": [
+      "bread slices",
+      "slices of bread",
+      "slice of bread",
+      "sandwich bread",
+      "toast bread",
+      "white bread",
+      "whole wheat bread"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 60,
+    "g_per_piece": 30,
+    "category": "grains",
+    "ambiguous": [
+      "sesame-free",
+      "soy-free"
+    ]
+  },
+  {
+    "name": "pita bread",
+    "unit": "pcs",
+    "aliases": [
+      "pita",
+      "pitas",
+      "pita breads",
+      "pitta"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 40,
+    "g_per_piece": 60,
+    "category": "grains",
+    "ambiguous": [
+      "sesame-free",
+      "soy-free"
+    ]
+  },
+  {
+    "name": "flour tortillas",
+    "unit": "pcs",
+    "aliases": [
+      "flour tortilla",
+      "wheat tortillas"
+    ],
+    "generic": [
+      "tortillas",
+      "tortilla",
+      "wraps",
+      "wrap"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 50,
+    "g_per_piece": 40,
+    "category": "grains",
+    "ambiguous": [
+      "sesame-free",
+      "soy-free"
+    ]
+  },
+  {
+    "name": "corn tortillas",
+    "unit": "pcs",
+    "aliases": [
+      "corn tortilla"
+    ],
+    "max_home": 60,
+    "g_per_piece": 25,
+    "category": "grains",
+    "flags": [],
+    "ambiguous": [
+      "soy-free"
+    ]
+  },
+  {
+    "name": "pasta",
+    "unit": "g",
+    "aliases": [
+      "spaghetti",
+      "penne",
+      "macaroni",
+      "fusilli",
+      "linguine",
+      "rigatoni",
+      "dried pasta"
+    ],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 10000,
+    "needs_cooking": true,
+    "category": "grains",
+    "ambiguous": []
+  },
+  {
+    "name": "egg noodles",
+    "unit": "g",
+    "aliases": [],
+    "flags": [
+      "egg",
+      "gluten"
+    ],
+    "max_home": 5000,
+    "needs_cooking": true,
+    "category": "grains",
+    "ambiguous": []
+  },
+  {
+    "name": "rice noodles",
+    "unit": "g",
+    "aliases": [
+      "rice vermicelli",
+      "rice stick noodles"
+    ],
+    "max_home": 5000,
+    "needs_cooking": true,
+    "category": "grains",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "rice",
+    "unit": "g",
+    "aliases": [
+      "white rice",
+      "uncooked rice",
+      "basmati rice",
+      "jasmine rice",
+      "long-grain rice",
+      "dry rice"
+    ],
+    "max_home": 15000,
+    "g_per_ml": 0.8,
+    "needs_cooking": true,
+    "category": "grains",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "arborio rice",
+    "unit": "g",
+    "aliases": [
+      "risotto rice",
+      "carnaroli rice"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.8,
+    "needs_cooking": true,
+    "category": "grains",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cooked rice",
+    "unit": "g",
+    "aliases": [
+      "leftover rice",
+      "leftover cooked rice",
+      "day-old rice",
+      "steamed rice"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.6,
+    "category": "grains",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "couscous",
+    "unit": "g",
+    "aliases": [],
+    "flags": [
+      "gluten"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.7,
+    "needs_cooking": true,
+    "category": "grains",
+    "ambiguous": []
+  },
+  {
+    "name": "quinoa",
+    "unit": "g",
+    "aliases": [],
+    "max_home": 5000,
+    "g_per_ml": 0.75,
+    "needs_cooking": true,
+    "category": "grains",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "onions",
+    "unit": "pcs",
+    "aliases": [
+      "onion",
+      "yellow onion",
+      "yellow onions",
+      "white onion",
+      "white onions",
+      "red onion",
+      "red onions",
+      "brown onion"
+    ],
+    "max_home": 40,
+    "g_per_piece": 150,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "spring onions",
+    "unit": "pcs",
+    "aliases": [
+      "spring onion",
+      "scallions",
+      "scallion",
+      "green onions",
+      "green onion"
+    ],
+    "max_home": 40,
+    "g_per_piece": 15,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "garlic",
+    "unit": "pcs",
+    "aliases": [
+      "garlic cloves",
+      "garlic clove",
+      "cloves of garlic",
+      "clove of garlic"
+    ],
+    "max_home": 100,
+    "g_per_piece": 5,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "tomatoes",
+    "unit": "pcs",
+    "aliases": [
+      "tomato",
+      "fresh tomatoes",
+      "ripe tomatoes",
+      "plum tomatoes"
+    ],
+    "max_home": 40,
+    "g_per_piece": 120,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cherry tomatoes",
+    "unit": "g",
+    "aliases": [
+      "cherry tomato",
+      "grape tomatoes"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.6,
+    "g_per_piece": 15,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "canned tomatoes",
+    "unit": "g",
+    "aliases": [
+      "tinned tomatoes",
+      "crushed tomatoes",
+      "canned diced tomatoes",
+      "tomato passata",
+      "passata",
+      "tinned chopped tomatoes",
+      "canned chopped tomatoes"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 1.0,
+    "g_per_piece": 400,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "tomato paste",
+    "unit": "g",
+    "aliases": [
+      "tomato puree",
+      "tomato concentrate"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 1.1,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "potatoes",
+    "unit": "pcs",
+    "aliases": [
+      "potato",
+      "baking potatoes",
+      "russet potatoes",
+      "yukon gold potatoes"
+    ],
+    "max_home": 50,
+    "g_per_piece": 200,
+    "needs_cooking": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "sweet potatoes",
+    "unit": "pcs",
+    "aliases": [
+      "sweet potato",
+      "yams"
+    ],
+    "max_home": 30,
+    "g_per_piece": 250,
+    "needs_cooking": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "carrots",
+    "unit": "pcs",
+    "aliases": [
+      "carrot"
+    ],
+    "max_home": 50,
+    "g_per_piece": 70,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "celery",
+    "unit": "pcs",
+    "aliases": [
+      "celery stalks",
+      "celery stalk",
+      "celery sticks",
+      "stalks of celery"
+    ],
+    "max_home": 30,
+    "g_per_piece": 40,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cucumbers",
+    "unit": "pcs",
+    "aliases": [
+      "cucumber"
+    ],
+    "max_home": 30,
+    "g_per_piece": 300,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "bell peppers",
+    "unit": "pcs",
+    "aliases": [
+      "bell pepper",
+      "red pepper",
+      "red peppers",
+      "green pepper",
+      "green peppers",
+      "yellow pepper",
+      "capsicum",
+      "red bell pepper",
+      "sweet peppers"
+    ],
+    "max_home": 30,
+    "g_per_piece": 150,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "chili peppers",
+    "unit": "pcs",
+    "aliases": [
+      "chili pepper",
+      "chilli",
+      "chillies",
+      "red chili",
+      "green chili",
+      "jalapeno",
+      "jalapenos",
+      "fresh chili"
+    ],
+    "max_home": 60,
+    "g_per_piece": 15,
+    "seasoning": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "zucchini",
+    "unit": "pcs",
+    "aliases": [
+      "zucchinis",
+      "courgette",
+      "courgettes"
+    ],
+    "max_home": 30,
+    "g_per_piece": 200,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "eggplant",
+    "unit": "pcs",
+    "aliases": [
+      "eggplants",
+      "aubergine",
+      "aubergines"
+    ],
+    "max_home": 20,
+    "g_per_piece": 300,
+    "needs_cooking": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "broccoli",
+    "unit": "g",
+    "aliases": [
+      "broccoli florets",
+      "broccoli head"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.38,
+    "g_per_piece": 350,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cauliflower",
+    "unit": "g",
+    "aliases": [
+      "cauliflower florets"
+    ],
+    "max_home": 4000,
+    "g_per_ml": 0.45,
+    "g_per_piece": 600,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "spinach",
+    "unit": "g",
+    "aliases": [
+      "baby spinach",
+      "fresh spinach",
+      "spinach leaves"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.125,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "kale",
+    "unit": "g",
+    "aliases": [
+      "curly kale",
+      "kale leaves"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.1,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "lettuce",
+    "unit": "pcs",
+    "aliases": [
+      "romaine lettuce",
+      "romaine",
+      "iceberg lettuce",
+      "lettuce head",
+      "head of lettuce"
+    ],
+    "max_home": 10,
+    "g_per_piece": 400,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cabbage",
+    "unit": "g",
+    "aliases": [
+      "white cabbage",
+      "green cabbage",
+      "red cabbage"
+    ],
+    "max_home": 4000,
+    "g_per_ml": 0.35,
+    "g_per_piece": 900,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "mushrooms",
+    "unit": "g",
+    "aliases": [
+      "mushroom",
+      "button mushrooms",
+      "white mushrooms",
+      "cremini mushrooms",
+      "brown mushrooms"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.3,
+    "g_per_piece": 20,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "green beans",
+    "unit": "g",
+    "aliases": [
+      "string beans",
+      "french beans"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.45,
+    "needs_cooking": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "frozen peas",
+    "unit": "g",
+    "aliases": [
+      "peas",
+      "green peas"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.6,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "sweetcorn",
+    "unit": "g",
+    "aliases": [
+      "corn",
+      "canned corn",
+      "corn kernels",
+      "sweet corn"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.7,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "pumpkin",
+    "unit": "g",
+    "aliases": [
+      "butternut squash",
+      "squash"
+    ],
+    "max_home": 6000,
+    "g_per_ml": 0.5,
+    "needs_cooking": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "avocados",
+    "unit": "pcs",
+    "aliases": [
+      "avocado",
+      "ripe avocados"
+    ],
+    "max_home": 30,
+    "g_per_piece": 200,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "ginger",
+    "unit": "g",
+    "aliases": [
+      "fresh ginger",
+      "ginger root"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.5,
+    "seasoning": true,
+    "category": "vegetables",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "bananas",
+    "unit": "pcs",
+    "aliases": [
+      "banana",
+      "ripe bananas",
+      "ripe banana"
+    ],
+    "max_home": 40,
+    "g_per_piece": 120,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "frozen bananas",
+    "unit": "pcs",
+    "aliases": [
+      "frozen banana"
+    ],
+    "max_home": 30,
+    "g_per_piece": 120,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "apples",
+    "unit": "pcs",
+    "aliases": [
+      "apple",
+      "green apples",
+      "red apples"
+    ],
+    "max_home": 40,
+    "g_per_piece": 180,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "pears",
+    "unit": "pcs",
+    "aliases": [
+      "pear"
+    ],
+    "max_home": 30,
+    "g_per_piece": 180,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "lemons",
+    "unit": "pcs",
+    "aliases": [
+      "lemon"
+    ],
+    "max_home": 30,
+    "g_per_piece": 100,
+    "category": "fruit",
+    "generic": [
+      "lemon juice",
+      "juice of a lemon",
+      "lemon zest"
+    ],
+    "g_per_ml": 1.0,
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "limes",
+    "unit": "pcs",
+    "aliases": [
+      "lime"
+    ],
+    "max_home": 30,
+    "g_per_piece": 65,
+    "category": "fruit",
+    "generic": [
+      "lime juice",
+      "juice of a lime",
+      "lime zest"
+    ],
+    "g_per_ml": 1.0,
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "oranges",
+    "unit": "pcs",
+    "aliases": [
+      "orange"
+    ],
+    "max_home": 40,
+    "g_per_piece": 150,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "mangoes",
+    "unit": "pcs",
+    "aliases": [
+      "mango",
+      "mangos"
+    ],
+    "max_home": 20,
+    "g_per_piece": 300,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "strawberries",
+    "unit": "g",
+    "aliases": [
+      "strawberry",
+      "fresh strawberries"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.6,
+    "g_per_piece": 15,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "blueberries",
+    "unit": "g",
+    "aliases": [
+      "blueberry",
+      "fresh blueberries",
+      "frozen blueberries"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.6,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "mixed berries",
+    "unit": "g",
+    "aliases": [
+      "frozen berries",
+      "frozen mixed berries",
+      "berries"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.6,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "raisins",
+    "unit": "g",
+    "aliases": [
+      "sultanas"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.6,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "dates",
+    "unit": "g",
+    "aliases": [
+      "medjool dates",
+      "pitted dates"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.6,
+    "g_per_piece": 8,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "shredded coconut",
+    "unit": "g",
+    "aliases": [
+      "desiccated coconut",
+      "coconut flakes"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.35,
+    "category": "fruit",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "basil",
+    "unit": "g",
+    "aliases": [
+      "fresh basil",
+      "basil leaves"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.1,
+    "seasoning": true,
+    "category": "herbs",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "parsley",
+    "unit": "g",
+    "aliases": [
+      "fresh parsley",
+      "flat-leaf parsley"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.125,
+    "seasoning": true,
+    "category": "herbs",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "cilantro",
+    "unit": "g",
+    "aliases": [
+      "fresh cilantro",
+      "coriander leaves",
+      "fresh coriander"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.125,
+    "seasoning": true,
+    "category": "herbs",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "mint",
+    "unit": "g",
+    "aliases": [
+      "fresh mint",
+      "mint leaves"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.1,
+    "seasoning": true,
+    "category": "herbs",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "dried oregano",
+    "unit": "g",
+    "aliases": [
+      "oregano"
+    ],
+    "max_home": 300,
+    "g_per_ml": 0.2,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "dried thyme",
+    "unit": "g",
+    "aliases": [
+      "thyme"
+    ],
+    "max_home": 300,
+    "g_per_ml": 0.25,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "canned chickpeas",
+    "unit": "g",
+    "aliases": [
+      "chickpeas",
+      "chickpea",
+      "garbanzo beans",
+      "tinned chickpeas",
+      "cooked chickpeas"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.65,
+    "g_per_piece": 240,
+    "category": "legumes",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "dried chickpeas",
+    "unit": "g",
+    "aliases": [
+      "dry chickpeas",
+      "dried garbanzo beans"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.8,
+    "needs_cooking": true,
+    "category": "legumes",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "red lentils",
+    "unit": "g",
+    "aliases": [
+      "lentils",
+      "lentil",
+      "split red lentils",
+      "dried lentils"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.85,
+    "needs_cooking": true,
+    "category": "legumes",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "black beans",
+    "unit": "g",
+    "aliases": [
+      "canned black beans",
+      "tinned black beans"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.7,
+    "g_per_piece": 240,
+    "category": "legumes",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "kidney beans",
+    "unit": "g",
+    "aliases": [
+      "canned kidney beans",
+      "red kidney beans"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.7,
+    "g_per_piece": 240,
+    "category": "legumes",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "white beans",
+    "unit": "g",
+    "aliases": [
+      "cannellini beans",
+      "canned white beans",
+      "navy beans"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.7,
+    "g_per_piece": 240,
+    "category": "legumes",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "tofu",
+    "unit": "g",
+    "aliases": [
+      "firm tofu",
+      "extra firm tofu",
+      "extra-firm tofu"
+    ],
+    "max_home": 3000,
+    "g_per_piece": 400,
+    "category": "protein",
+    "flags": [
+      "soy"
+    ],
+    "ambiguous": []
+  },
+  {
+    "name": "peanut butter",
+    "unit": "g",
+    "aliases": [
+      "smooth peanut butter",
+      "crunchy peanut butter"
+    ],
+    "flags": [
+      "nuts",
+      "peanut"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 1.05,
+    "category": "nuts_seeds",
+    "ambiguous": []
+  },
+  {
+    "name": "almonds",
+    "unit": "g",
+    "aliases": [
+      "almond",
+      "whole almonds",
+      "sliced almonds",
+      "flaked almonds"
+    ],
+    "flags": [
+      "nuts",
+      "tree_nut"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.6,
+    "category": "nuts_seeds",
+    "ambiguous": []
+  },
+  {
+    "name": "walnuts",
+    "unit": "g",
+    "aliases": [
+      "walnut",
+      "walnut halves",
+      "chopped walnuts"
+    ],
+    "flags": [
+      "nuts",
+      "tree_nut"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.45,
+    "category": "nuts_seeds",
+    "ambiguous": []
+  },
+  {
+    "name": "peanuts",
+    "unit": "g",
+    "aliases": [
+      "peanut",
+      "roasted peanuts",
+      "salted peanuts"
+    ],
+    "flags": [
+      "nuts",
+      "peanut"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.6,
+    "category": "nuts_seeds",
+    "ambiguous": []
+  },
+  {
+    "name": "cashews",
+    "unit": "g",
+    "aliases": [
+      "cashew",
+      "cashew nuts"
+    ],
+    "flags": [
+      "nuts",
+      "tree_nut"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 0.55,
+    "category": "nuts_seeds",
+    "ambiguous": []
+  },
+  {
+    "name": "sesame seeds",
+    "unit": "g",
+    "aliases": [
+      "sesame seed"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.6,
+    "seasoning": true,
+    "category": "nuts_seeds",
+    "flags": [
+      "sesame"
+    ],
+    "ambiguous": []
+  },
+  {
+    "name": "chia seeds",
+    "unit": "g",
+    "aliases": [
+      "chia"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.7,
+    "category": "nuts_seeds",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "tahini",
+    "unit": "g",
+    "aliases": [
+      "sesame paste",
+      "tahina"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.0,
+    "category": "nuts_seeds",
+    "flags": [
+      "sesame"
+    ],
+    "ambiguous": []
+  },
+  {
+    "name": "chicken breast",
+    "unit": "g",
+    "aliases": [
+      "chicken breasts",
+      "chicken fillet",
+      "chicken fillets",
+      "boneless chicken breast",
+      "skinless chicken breast"
+    ],
+    "generic": [
+      "chicken"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 10000,
+    "g_per_piece": 200,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "chicken thighs",
+    "unit": "g",
+    "aliases": [
+      "chicken thigh",
+      "boneless chicken thighs",
+      "chicken thigh fillets"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 10000,
+    "g_per_piece": 120,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "ground beef",
+    "unit": "g",
+    "aliases": [
+      "minced beef",
+      "beef mince",
+      "ground meat",
+      "minced meat",
+      "lean ground beef"
+    ],
+    "generic": [
+      "beef"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 10000,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "beef steak",
+    "unit": "g",
+    "aliases": [
+      "steak",
+      "steaks",
+      "sirloin steak",
+      "ribeye steak",
+      "beef steaks"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 8000,
+    "g_per_piece": 250,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "bacon",
+    "unit": "g",
+    "aliases": [
+      "bacon strips",
+      "bacon slices",
+      "streaky bacon",
+      "bacon rashers"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 3000,
+    "g_per_piece": 25,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "ham",
+    "unit": "g",
+    "aliases": [
+      "sliced ham",
+      "ham slices",
+      "cooked ham",
+      "deli ham"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 3000,
+    "g_per_piece": 15,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "sausages",
+    "unit": "pcs",
+    "aliases": [
+      "sausage",
+      "pork sausages",
+      "beef sausages"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 40,
+    "g_per_piece": 60,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": [
+      "soy-free"
+    ]
+  },
+  {
+    "name": "salmon",
+    "unit": "g",
+    "aliases": [
+      "salmon fillet",
+      "salmon fillets",
+      "fresh salmon"
+    ],
+    "flags": [
+      "finfish",
+      "fish"
+    ],
+    "max_home": 5000,
+    "g_per_piece": 150,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "white fish fillets",
+    "unit": "g",
+    "aliases": [
+      "white fish",
+      "cod",
+      "cod fillets",
+      "cod fillet",
+      "tilapia",
+      "tilapia fillets",
+      "haddock"
+    ],
+    "flags": [
+      "finfish",
+      "fish"
+    ],
+    "max_home": 5000,
+    "g_per_piece": 150,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "shrimp",
+    "unit": "g",
+    "aliases": [
+      "prawns",
+      "raw shrimp",
+      "raw prawns",
+      "peeled shrimp"
+    ],
+    "flags": [
+      "fish",
+      "shellfish"
+    ],
+    "max_home": 3000,
+    "needs_cooking": true,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "canned tuna",
+    "unit": "g",
+    "aliases": [
+      "tinned tuna",
+      "tuna in water",
+      "tuna in oil"
+    ],
+    "generic": [
+      "tuna",
+      "can of tuna",
+      "cans of tuna"
+    ],
+    "flags": [
+      "finfish",
+      "fish"
+    ],
+    "max_home": 3000,
+    "g_per_piece": 120,
+    "category": "protein",
+    "ambiguous": []
+  },
+  {
+    "name": "olive oil",
+    "unit": "ml",
+    "aliases": [
+      "extra virgin olive oil",
+      "extra-virgin olive oil",
+      "evoo"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.92,
+    "seasoning": true,
+    "category": "oils",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "vegetable oil",
+    "unit": "ml",
+    "aliases": [
+      "canola oil",
+      "sunflower oil",
+      "cooking oil",
+      "rapeseed oil",
+      "neutral oil"
+    ],
+    "generic": [
+      "oil"
+    ],
+    "max_home": 5000,
+    "g_per_ml": 0.92,
+    "seasoning": true,
+    "category": "oils",
+    "flags": [],
+    "ambiguous": [
+      "peanut-free",
+      "sesame-free",
+      "soy-free",
+      "tree-nut-free"
+    ]
+  },
+  {
+    "name": "sesame oil",
+    "unit": "ml",
+    "aliases": [
+      "toasted sesame oil"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 0.92,
+    "seasoning": true,
+    "category": "oils",
+    "flags": [
+      "sesame"
+    ],
+    "ambiguous": []
+  },
+  {
+    "name": "coconut oil",
+    "unit": "ml",
+    "aliases": [],
+    "max_home": 2000,
+    "g_per_ml": 0.92,
+    "seasoning": true,
+    "category": "oils",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "soy sauce",
+    "unit": "ml",
+    "aliases": [
+      "soya sauce",
+      "light soy sauce"
+    ],
+    "flags": [
+      "gluten",
+      "soy"
+    ],
+    "ambiguous": [
+      "gluten-free"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.1,
+    "seasoning": true,
+    "category": "condiments"
+  },
+  {
+    "name": "white vinegar",
+    "unit": "ml",
+    "aliases": [
+      "vinegar",
+      "white wine vinegar",
+      "apple cider vinegar",
+      "cider vinegar"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 1.0,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "balsamic vinegar",
+    "unit": "ml",
+    "aliases": [
+      "balsamic"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 1.05,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "mustard",
+    "unit": "g",
+    "aliases": [
+      "dijon mustard",
+      "yellow mustard",
+      "wholegrain mustard"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 1.05,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "mayonnaise",
+    "unit": "g",
+    "aliases": [
+      "mayo"
+    ],
+    "flags": [
+      "egg"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 0.95,
+    "seasoning": true,
+    "category": "condiments",
+    "ambiguous": [
+      "soy-free"
+    ]
+  },
+  {
+    "name": "ketchup",
+    "unit": "g",
+    "aliases": [
+      "tomato ketchup"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.15,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "hot sauce",
+    "unit": "ml",
+    "aliases": [
+      "sriracha",
+      "chili sauce",
+      "tabasco"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 1.05,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "honey",
+    "unit": "ml",
+    "aliases": [
+      "runny honey"
+    ],
+    "flags": [
+      "honey"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 1.4,
+    "seasoning": true,
+    "category": "condiments",
+    "ambiguous": []
+  },
+  {
+    "name": "maple syrup",
+    "unit": "ml",
+    "aliases": [
+      "pure maple syrup"
+    ],
+    "max_home": 2000,
+    "g_per_ml": 1.3,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "jam",
+    "unit": "g",
+    "aliases": [
+      "strawberry jam",
+      "raspberry jam",
+      "jelly",
+      "fruit jam",
+      "apricot jam"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 1.3,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "coconut milk",
+    "unit": "ml",
+    "aliases": [
+      "canned coconut milk",
+      "tinned coconut milk",
+      "full-fat coconut milk"
+    ],
+    "max_home": 3000,
+    "g_per_ml": 1.0,
+    "g_per_piece": 400,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "vegetable stock",
+    "unit": "ml",
+    "aliases": [
+      "vegetable broth",
+      "veg stock",
+      "veggie stock",
+      "vegetable bouillon"
+    ],
+    "generic": [
+      "stock",
+      "broth"
+    ],
+    "max_home": 10000,
+    "g_per_ml": 1.0,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": [],
+    "ambiguous": [
+      "soy-free"
+    ]
+  },
+  {
+    "name": "chicken stock",
+    "unit": "ml",
+    "aliases": [
+      "chicken broth",
+      "chicken bouillon"
+    ],
+    "flags": [
+      "meat"
+    ],
+    "max_home": 10000,
+    "g_per_ml": 1.0,
+    "seasoning": true,
+    "category": "condiments",
+    "ambiguous": [
+      "soy-free"
+    ]
+  },
+  {
+    "name": "pesto",
+    "unit": "g",
+    "aliases": [
+      "basil pesto",
+      "green pesto",
+      "pesto sauce"
+    ],
+    "flags": [
+      "dairy",
+      "nuts",
+      "tree_nut"
+    ],
+    "ambiguous": [
+      "peanut-free",
+      "sesame-free",
+      "soy-free",
+      "vegetarian"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 1.0,
+    "category": "condiments"
+  },
+  {
+    "name": "curry paste",
+    "unit": "g",
+    "aliases": [
+      "red curry paste",
+      "green curry paste",
+      "thai curry paste"
+    ],
+    "ambiguous": [
+      "fish-free",
+      "peanut-free",
+      "pescatarian",
+      "sesame-free",
+      "shellfish-free",
+      "soy-free",
+      "tree-nut-free",
+      "vegan",
+      "vegetarian"
+    ],
+    "max_home": 1000,
+    "g_per_ml": 1.1,
+    "seasoning": true,
+    "category": "condiments",
+    "flags": []
+  },
+  {
+    "name": "ground cumin",
+    "unit": "g",
+    "aliases": [
+      "cumin",
+      "cumin powder"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.5,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "paprika",
+    "unit": "g",
+    "aliases": [
+      "smoked paprika",
+      "sweet paprika"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.45,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "ground cinnamon",
+    "unit": "g",
+    "aliases": [
+      "cinnamon",
+      "cinnamon powder"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.55,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "chili flakes",
+    "unit": "g",
+    "aliases": [
+      "red pepper flakes",
+      "crushed red pepper",
+      "chilli flakes",
+      "chili powder",
+      "chilli powder"
+    ],
+    "max_home": 300,
+    "g_per_ml": 0.4,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "curry powder",
+    "unit": "g",
+    "aliases": [],
+    "max_home": 500,
+    "g_per_ml": 0.45,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "ground turmeric",
+    "unit": "g",
+    "aliases": [
+      "turmeric",
+      "turmeric powder"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.5,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "garam masala",
+    "unit": "g",
+    "aliases": [],
+    "max_home": 500,
+    "g_per_ml": 0.5,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "ground nutmeg",
+    "unit": "g",
+    "aliases": [
+      "nutmeg"
+    ],
+    "max_home": 300,
+    "g_per_ml": 0.5,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  },
+  {
+    "name": "garlic powder",
+    "unit": "g",
+    "aliases": [
+      "granulated garlic"
+    ],
+    "max_home": 500,
+    "g_per_ml": 0.6,
+    "seasoning": true,
+    "category": "spices",
+    "flags": [],
+    "ambiguous": []
+  }
+]

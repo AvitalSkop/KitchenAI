@@ -1,0 +1,256 @@
+{
+ "_doc": "Ingredient-level substitution groups. A recipe ingredient with role 'sub' and group G may be replaced by any member of G that the user has. 'ratio' = amount of the member per 1 unit of mass of the reference member (converted through grams), so quantities stay culinarily equivalent. Only conservative, widely accepted swaps are listed.",
+ "cooking_fat": {
+  "members": {
+   "butter": 1.0,
+   "vegetable oil": 0.8,
+   "olive oil": 0.8,
+   "coconut oil": 0.8
+  },
+  "note": "fat for frying / greasing"
+ },
+ "frying_oil": {
+  "members": {
+   "vegetable oil": 1.0,
+   "olive oil": 1.0,
+   "coconut oil": 1.0
+  }
+ },
+ "milk": {
+  "members": {
+   "milk": 1.0,
+   "oat milk": 1.0,
+   "soy milk": 1.0,
+   "almond milk": 1.0
+  }
+ },
+ "melting_cheese": {
+  "members": {
+   "cheddar cheese": 1.0,
+   "mozzarella": 1.0,
+   "gouda": 1.0
+  }
+ },
+ "hard_cheese": {
+  "members": {
+   "parmesan": 1.0,
+   "cheddar cheese": 1.2
+  }
+ },
+ "dry_sugar": {
+  "members": {
+   "sugar": 1.0,
+   "brown sugar": 1.0
+  }
+ },
+ "liquid_sweetener": {
+  "members": {
+   "honey": 1.0,
+   "maple syrup": 1.0
+  }
+ },
+ "any_sweetener": {
+  "members": {
+   "sugar": 1.0,
+   "brown sugar": 1.0,
+   "honey": 0.8,
+   "maple syrup": 0.9
+  }
+ },
+ "stock": {
+  "members": {
+   "vegetable stock": 1.0,
+   "chicken stock": 1.0
+  }
+ },
+ "citrus": {
+  "members": {
+   "lemons": 1.0,
+   "limes": 1.0
+  }
+ },
+ "leafy_greens": {
+  "members": {
+   "spinach": 1.0,
+   "kale": 1.0
+  }
+ },
+ "tortillas": {
+  "members": {
+   "flour tortillas": 1.0,
+   "corn tortillas": 1.0
+  }
+ },
+ "canned_beans": {
+  "members": {
+   "black beans": 1.0,
+   "kidney beans": 1.0,
+   "white beans": 1.0
+  }
+ },
+ "onion": {
+  "members": {
+   "onions": 1.0,
+   "spring onions": 1.0
+  }
+ },
+ "fresh_tomato": {
+  "members": {
+   "tomatoes": 1.0,
+   "cherry tomatoes": 1.0
+  }
+ },
+ "soft_herb": {
+  "members": {
+   "parsley": 1.0,
+   "cilantro": 1.0,
+   "basil": 1.0,
+   "mint": 1.0
+  }
+ },
+ "creamy_dairy": {
+  "members": {
+   "plain yogurt": 1.0,
+   "sour cream": 1.0
+  }
+ },
+ "nut": {
+  "members": {
+   "walnuts": 1.0,
+   "almonds": 1.0,
+   "cashews": 1.0,
+   "peanuts": 1.0
+  }
+ },
+ "nut_butter": {
+  "members": {
+   "peanut butter": 1.0,
+   "tahini": 1.0
+  }
+ },
+ "berries": {
+  "members": {
+   "strawberries": 1.0,
+   "blueberries": 1.0,
+   "mixed berries": 1.0
+  }
+ },
+ "white_fish_or_salmon": {
+  "members": {
+   "white fish fillets": 1.0,
+   "salmon": 1.0
+  }
+ },
+ "chicken": {
+  "members": {
+   "chicken breast": 1.0,
+   "chicken thighs": 1.0
+  }
+ },
+ "flour": {
+  "members": {
+   "all-purpose flour": 1.0,
+   "whole wheat flour": 1.0
+  }
+ },
+ "rice_side": {
+  "members": {
+   "rice": 1.0,
+   "cooked rice": 2.5
+  }
+ },
+ "noodles": {
+  "members": {
+   "egg noodles": 1.0,
+   "rice noodles": 1.0,
+   "pasta": 1.0
+  }
+ },
+ "creamy_tuna_binder": {
+  "members": {
+   "mayonnaise": 1.0,
+   "plain yogurt": 1.0,
+   "sour cream": 1.0
+  },
+  "note": "creamy binder for tuna/egg salad"
+ },
+ "salad_acid": {
+  "members": {
+   "white vinegar": 1.0,
+   "balsamic vinegar": 1.0
+  }
+ },
+ "chili": {
+  "members": {
+   "chili flakes": 1.0,
+   "chili peppers": 10.0
+  },
+  "note": "1 g dried flakes ~ 10 g fresh chili"
+ },
+ "fried_rice_veg": {
+  "members": {
+   "frozen peas": 1.0,
+   "sweetcorn": 1.0
+  }
+ },
+ "stir_fry_veg": {
+  "members": {
+   "bell peppers": 1.0,
+   "broccoli": 1.0,
+   "zucchini": 1.0,
+   "mushrooms": 1.0
+  }
+ },
+ "curry_spice": {
+  "members": {
+   "curry powder": 1.0,
+   "garam masala": 1.0
+  }
+ },
+ "curry_liquid": {
+  "members": {
+   "coconut milk": 1.0,
+   "canned tomatoes": 1.0
+  }
+ },
+ "roast_veg": {
+  "members": {
+   "zucchini": 1.0,
+   "eggplant": 1.0,
+   "sweet potatoes": 1.0
+  }
+ },
+ "roast_veg2": {
+  "members": {
+   "bell peppers": 1.0,
+   "carrots": 1.0
+  }
+ },
+ "tomato_base": {
+  "members": {
+   "canned tomatoes": 1.0,
+   "tomatoes": 1.0,
+   "tomato paste": 0.3
+  }
+ },
+ "baking_fat": {
+  "members": {
+   "butter": 1.0,
+   "vegetable oil": 0.8,
+   "coconut oil": 0.8
+  }
+ },
+ "leavening": {
+  "members": {
+   "baking powder": 1.0,
+   "baking soda": 0.25
+  },
+  "note": "soda is ~4x stronger; only valid when an acid is present, so used only as a minor swap"
+ },
+ "pudding_rice": {
+  "members": {
+   "arborio rice": 1.0,
+   "rice": 1.0
+  }
+ }
+}

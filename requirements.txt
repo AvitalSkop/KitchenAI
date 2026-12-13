@@ -1,0 +1,14 @@
+# Core (tested API surface: TRL 1.x prompt-completion SFT, PEFT LoRA, Transformers 5.x)
+torch>=2.6
+transformers>=5.0
+trl>=1.0
+peft>=0.17
+accelerate>=1.10
+datasets>=3.0
+tqdm
+matplotlib
+# Fast inference (recommended; Linux + NVIDIA). Install the vLLM build that matches your CUDA/torch.
+vllm>=0.11
+# Optional
+bitsandbytes>=0.45     # QLoRA / 4-bit inference on small GPUs
+bert-score>=0.3.13     # --bertscore
