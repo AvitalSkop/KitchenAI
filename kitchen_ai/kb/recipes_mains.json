@@ -1,0 +1,3990 @@
+[
+ {
+  "family": "Tomato Pasta",
+  "aliases": [
+   "tomato pasta",
+   "pasta with tomato sauce",
+   "pasta in tomato sauce"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "canned tomatoes",
+    400,
+    "req"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "olive oil",
+    30,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "basil",
+    10,
+    "opt"
+   ],
+   [
+    "parmesan",
+    30,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} in salted water until al dente.",
+   "Warm the {olive oil} in a pan.",
+   [
+    "Saute the sliced {garlic} for 1 minute.",
+    "garlic"
+   ],
+   "FILL",
+   "Add the {canned tomatoes} and simmer for 10 minutes.",
+   "Toss the {pasta} with the sauce.",
+   [
+    "Tear in the {basil}.",
+    "basil"
+   ],
+   [
+    "Serve with grated {parmesan}.",
+    "parmesan"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Pasta Pomodoro",
+    "aliases": [
+     "spaghetti pomodoro",
+     "pomodoro"
+    ]
+   },
+   {
+    "name": "Penne Arrabbiata",
+    "aliases": [
+     "arrabbiata",
+     "pasta arrabbiata",
+     "spicy tomato pasta"
+    ],
+    "extra": [
+     [
+      "chili flakes",
+      2,
+      "sub",
+      "chili"
+     ]
+    ],
+    "fill": {
+     "FILL": "Add the {chili flakes} and fry for 30 seconds."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Carbonara",
+  "aliases": [
+   "carbonara",
+   "pasta carbonara",
+   "spaghetti carbonara"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 20,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "bacon",
+    120,
+    "req"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "parmesan",
+    50,
+    "sub",
+    "hard_cheese"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} in salted water.",
+   "Fry the chopped {bacon} until crisp.",
+   "Whisk the {eggs} with the grated {parmesan} and plenty of black pepper.",
+   "Off the heat, toss the drained {pasta} with the {bacon} and the egg mixture, adding a splash of the cooking water, until creamy."
+  ],
+  "variants": [
+   {
+    "name": "Pasta Carbonara",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Mac and Cheese",
+  "aliases": [
+   "mac and cheese",
+   "macaroni and cheese",
+   "mac n cheese",
+   "mac & cheese"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 25,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "cheddar cheese",
+    150,
+    "sub",
+    "melting_cheese"
+   ],
+   [
+    "milk",
+    300,
+    "sub",
+    "milk"
+   ],
+   [
+    "butter",
+    30,
+    "req"
+   ],
+   [
+    "all-purpose flour",
+    20,
+    "sub",
+    "flour"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} until tender and drain.",
+   "Melt the {butter}, stir in the {all-purpose flour} and cook for 1 minute.",
+   "Gradually whisk in the {milk} and simmer until thick.",
+   "Stir in the {cheddar cheese} until melted.",
+   "Mix the sauce with the {pasta}.",
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Stovetop Mac and Cheese",
+    "aliases": [
+     "creamy mac and cheese"
+    ],
+    "fill": {
+     "FILL": "Serve hot."
+    }
+   },
+   {
+    "name": "Baked Mac and Cheese",
+    "aliases": [
+     "baked macaroni and cheese"
+    ],
+    "method": "oven",
+    "active": 25,
+    "total": 50,
+    "extra": [
+     [
+      "breadcrumbs",
+      30,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Transfer to a baking dish.",
+      [
+       "Scatter the {breadcrumbs} over the top.",
+       "breadcrumbs"
+      ],
+      "Bake at 190C for 20 minutes until bubbling."
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Pesto Pasta",
+  "aliases": [
+   "pesto pasta",
+   "pasta with pesto",
+   "pasta pesto"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "pesto",
+    80,
+    "req"
+   ],
+   [
+    "parmesan",
+    20,
+    "opt"
+   ],
+   [
+    "cherry tomatoes",
+    100,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} in salted water until al dente.",
+   "FILL",
+   "Drain, keeping a splash of the water, and toss with the {pesto}.",
+   [
+    "Add the halved {cherry tomatoes}.",
+    "cherry tomatoes"
+   ],
+   [
+    "Top with grated {parmesan}.",
+    "parmesan"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Pesto Pasta",
+    "aliases": [
+     "basil pesto pasta"
+    ]
+   },
+   {
+    "name": "Chicken Pesto Pasta",
+    "aliases": [
+     "pesto chicken pasta"
+    ],
+    "active": 25,
+    "total": 25,
+    "extra": [
+     [
+      "chicken breast",
+      200,
+      "sub",
+      "chicken"
+     ],
+     [
+      "olive oil",
+      10,
+      "sub",
+      "frying_oil"
+     ]
+    ],
+    "fill": {
+     "FILL": "Meanwhile slice the {chicken breast} and fry in the {olive oil} for 8 minutes until cooked through."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Garlic Pasta",
+  "aliases": [
+   "garlic pasta",
+   "aglio e olio",
+   "spaghetti aglio e olio",
+   "garlic and oil pasta"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "garlic",
+    4,
+    "req"
+   ],
+   [
+    "olive oil",
+    50,
+    "req"
+   ],
+   [
+    "chili flakes",
+    1,
+    "opt"
+   ],
+   [
+    "parsley",
+    10,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} in salted water until al dente.",
+   "Gently fry the thinly sliced {garlic} in the {olive oil} until pale golden.",
+   [
+    "Add the {chili flakes}.",
+    "chili flakes"
+   ],
+   "Toss the drained {pasta} in the flavoured oil with a splash of the cooking water.",
+   [
+    "Finish with chopped {parsley}.",
+    "parsley"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Spaghetti Aglio e Olio",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Bolognese",
+  "aliases": [
+   "bolognese",
+   "spaghetti bolognese",
+   "pasta bolognese",
+   "spag bol"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 20,
+   "total": 50,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    400,
+    "req"
+   ],
+   [
+    "canned tomatoes",
+    400,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "carrots",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "tomato paste",
+    20,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Heat the {olive oil} in a large pan.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the grated {carrots}.",
+    "carrots"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "FILL",
+   [
+    "Stir in the {tomato paste}.",
+    "tomato paste"
+   ],
+   "Add the {canned tomatoes} and simmer for 30 minutes.",
+   "Boil the {pasta} and serve with the sauce."
+  ],
+  "variants": [
+   {
+    "name": "Spaghetti Bolognese",
+    "aliases": [
+     "beef bolognese",
+     "meat sauce pasta"
+    ],
+    "extra": [
+     [
+      "ground beef",
+      400,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Add the {ground beef} and brown it, breaking it up."
+    }
+   },
+   {
+    "name": "Lentil Bolognese",
+    "aliases": [
+     "vegan bolognese",
+     "vegetarian bolognese"
+    ],
+    "extra": [
+     [
+      "red lentils",
+      150,
+      "req"
+     ],
+     [
+      "vegetable stock",
+      300,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir in the rinsed {red lentils}.",
+      [
+       "Add the {vegetable stock}.",
+       "vegetable stock"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Creamy Mushroom Pasta",
+  "aliases": [
+   "mushroom pasta",
+   "creamy mushroom pasta"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 20,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "mushrooms",
+    250,
+    "req"
+   ],
+   [
+    "heavy cream",
+    150,
+    "req"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "butter",
+    20,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "parmesan",
+    30,
+    "opt"
+   ],
+   [
+    "parsley",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} in salted water.",
+   "Fry the sliced {mushrooms} in the {butter} until golden.",
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "Pour in the {heavy cream} and simmer for 3 minutes.",
+   "Toss in the {pasta}.",
+   [
+    "Stir through the {parmesan}.",
+    "parmesan"
+   ],
+   [
+    "Finish with chopped {parsley}.",
+    "parsley"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Creamy Mushroom Pasta",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Noodles",
+  "aliases": [
+   "noodles",
+   "stir-fried noodles"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 20,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [],
+  "steps": [
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Peanut Noodles",
+    "aliases": [
+     "peanut butter noodles",
+     "satay noodles"
+    ],
+    "extra": [
+     [
+      "rice noodles",
+      200,
+      "sub",
+      "noodles"
+     ],
+     [
+      "peanut butter",
+      60,
+      "req"
+     ],
+     [
+      "soy sauce",
+      30,
+      "req"
+     ],
+     [
+      "limes",
+      1,
+      "opt"
+     ],
+     [
+      "spring onions",
+      2,
+      "opt"
+     ],
+     [
+      "honey",
+      10,
+      "sub",
+      "any_sweetener"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Cook the {rice noodles} according to the packet and drain.",
+      "Whisk the {peanut butter}, {soy sauce}, {honey} and a splash of hot water into a smooth sauce.",
+      "Toss the noodles in the sauce.",
+      [
+       "Squeeze over the {limes}.",
+       "limes"
+      ],
+      [
+       "Top with sliced {spring onions}.",
+       "spring onions"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Garlic Soy Noodles",
+    "aliases": [
+     "soy noodles",
+     "garlic noodles"
+    ],
+    "extra": [
+     [
+      "egg noodles",
+      200,
+      "sub",
+      "noodles"
+     ],
+     [
+      "soy sauce",
+      30,
+      "req"
+     ],
+     [
+      "garlic",
+      3,
+      "req"
+     ],
+     [
+      "vegetable oil",
+      15,
+      "sub",
+      "frying_oil"
+     ],
+     [
+      "sesame oil",
+      5,
+      "opt"
+     ],
+     [
+      "spring onions",
+      2,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Cook the {egg noodles} and drain.",
+      "Fry the minced {garlic} in the {vegetable oil} for 1 minute.",
+      "Add the noodles and {soy sauce} and toss for 2 minutes.",
+      [
+       "Drizzle with the {sesame oil}.",
+       "sesame oil"
+      ],
+      [
+       "Top with sliced {spring onions}.",
+       "spring onions"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Fried Rice",
+  "aliases": [
+   "fried rice"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "cooked rice",
+    450,
+    "req"
+   ],
+   [
+    "soy sauce",
+    20,
+    "req"
+   ],
+   [
+    "vegetable oil",
+    20,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "spring onions",
+    2,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Heat the {vegetable oil} in a large pan or wok over high heat.",
+   "FILL",
+   "Add the {cooked rice} and stir-fry for 3 minutes, breaking up clumps.",
+   "Season with the {soy sauce}.",
+   [
+    "Scatter with sliced {spring onions}.",
+    "spring onions"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Egg Fried Rice",
+    "aliases": [
+     "egg rice"
+    ],
+    "extra": [
+     [
+      "eggs",
+      2,
+      "req"
+     ],
+     [
+      "frozen peas",
+      80,
+      "opt"
+     ],
+     [
+      "carrots",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      [
+       "Fry the diced {carrots} for 3 minutes.",
+       "carrots"
+      ],
+      [
+       "Add the {frozen peas}.",
+       "frozen peas"
+      ],
+      "Push to one side and scramble the {eggs}."
+     ]
+    }
+   },
+   {
+    "name": "Vegetable Fried Rice",
+    "aliases": [
+     "veggie fried rice"
+    ],
+    "extra": [
+     [
+      "carrots",
+      1,
+      "req"
+     ],
+     [
+      "frozen peas",
+      80,
+      "sub",
+      "fried_rice_veg"
+     ],
+     [
+      "bell peppers",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Fry the diced {carrots} for 3 minutes.",
+      [
+       "Add the diced {bell peppers}.",
+       "bell peppers"
+      ],
+      "Add the {frozen peas}."
+     ]
+    }
+   },
+   {
+    "name": "Chicken Fried Rice",
+    "aliases": [],
+    "extra": [
+     [
+      "chicken breast",
+      200,
+      "sub",
+      "chicken"
+     ],
+     [
+      "eggs",
+      1,
+      "opt"
+     ],
+     [
+      "frozen peas",
+      60,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir-fry the diced {chicken breast} for 6 minutes until cooked through.",
+      [
+       "Add the {frozen peas}.",
+       "frozen peas"
+      ],
+      [
+       "Push to one side and scramble the {eggs}.",
+       "eggs"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Risotto",
+  "aliases": [
+   "risotto"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 35,
+   "total": 40,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "arborio rice",
+    200,
+    "req"
+   ],
+   [
+    "vegetable stock",
+    800,
+    "sub",
+    "stock"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "butter",
+    30,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "parmesan",
+    40,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Melt the {butter} in a wide pan.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   "FILL_1",
+   "Add the {arborio rice} and stir for 1 minute.",
+   "Add the hot {vegetable stock} a ladle at a time, stirring, for about 20 minutes until creamy.",
+   "FILL_2",
+   [
+    "Stir in the {parmesan}.",
+    "parmesan"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Mushroom Risotto",
+    "aliases": [],
+    "extra": [
+     [
+      "mushrooms",
+      250,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL_1": "Add the sliced {mushrooms} and cook until golden."
+    }
+   },
+   {
+    "name": "Pea Risotto",
+    "aliases": [
+     "risotto with peas",
+     "pea and parmesan risotto"
+    ],
+    "extra": [
+     [
+      "frozen peas",
+      150,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL_2": "Stir in the {frozen peas} for the last 3 minutes."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Stir-Fry",
+  "aliases": [
+   "stir fry",
+   "stir-fry",
+   "stirfry"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 20,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "soy sauce",
+    30,
+    "req"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "vegetable oil",
+    20,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "cooked rice",
+    300,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Heat the {vegetable oil} in a wok or large pan over high heat.",
+   "FILL",
+   [
+    "Add the {garlic} for the last minute.",
+    "garlic"
+   ],
+   "Add the {soy sauce} and toss.",
+   [
+    "Serve over the warmed {cooked rice}.",
+    "cooked rice"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Chicken Stir-Fry",
+    "aliases": [
+     "chicken stir fry"
+    ],
+    "extra": [
+     [
+      "chicken breast",
+      300,
+      "sub",
+      "chicken"
+     ],
+     [
+      "bell peppers",
+      1,
+      "sub",
+      "stir_fry_veg"
+     ],
+     [
+      "carrots",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir-fry the sliced {chicken breast} for 6 minutes until cooked through.",
+      "Add the sliced {bell peppers} and stir-fry for 3 minutes.",
+      [
+       "Add the sliced {carrots}.",
+       "carrots"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Tofu Vegetable Stir-Fry",
+    "aliases": [
+     "tofu stir fry",
+     "tofu stir-fry"
+    ],
+    "extra": [
+     [
+      "tofu",
+      250,
+      "req"
+     ],
+     [
+      "bell peppers",
+      1,
+      "sub",
+      "stir_fry_veg"
+     ],
+     [
+      "zucchini",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Fry the cubed {tofu} until golden.",
+      "Add the sliced {bell peppers} and stir-fry for 3 minutes.",
+      [
+       "Add the sliced {zucchini}.",
+       "zucchini"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Beef and Broccoli",
+    "aliases": [
+     "beef broccoli stir fry",
+     "beef & broccoli"
+    ],
+    "extra": [
+     [
+      "beef steak",
+      300,
+      "req"
+     ],
+     [
+      "broccoli",
+      250,
+      "req"
+     ],
+     [
+      "ginger",
+      5,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir-fry the thinly sliced {beef steak} for 2 minutes and set aside.",
+      "Stir-fry the {broccoli} florets for 4 minutes with a splash of water.",
+      [
+       "Add the grated {ginger}.",
+       "ginger"
+      ],
+      "Return the {beef steak} to the pan."
+     ]
+    }
+   },
+   {
+    "name": "Shrimp Stir-Fry",
+    "aliases": [
+     "prawn stir fry",
+     "shrimp stir fry"
+    ],
+    "extra": [
+     [
+      "shrimp",
+      250,
+      "req"
+     ],
+     [
+      "bell peppers",
+      1,
+      "sub",
+      "stir_fry_veg"
+     ],
+     [
+      "spring onions",
+      2,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir-fry the sliced {bell peppers} for 3 minutes.",
+      "Add the {shrimp} and cook for 3 minutes until pink.",
+      [
+       "Add the sliced {spring onions}.",
+       "spring onions"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Vegetable Stir-Fry",
+    "aliases": [
+     "veggie stir fry",
+     "vegetable stir fry"
+    ],
+    "extra": [
+     [
+      "broccoli",
+      200,
+      "sub",
+      "stir_fry_veg"
+     ],
+     [
+      "carrots",
+      1,
+      "req"
+     ],
+     [
+      "bell peppers",
+      1,
+      "opt"
+     ],
+     [
+      "mushrooms",
+      100,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir-fry the {broccoli} and sliced {carrots} for 4 minutes.",
+      [
+       "Add the sliced {bell peppers}.",
+       "bell peppers"
+      ],
+      [
+       "Add the sliced {mushrooms}.",
+       "mushrooms"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Curry",
+  "aliases": [
+   "curry"
+  ],
+  "defaults": {
+   "servings": 3,
+   "active": 15,
+   "total": 35,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "ginger",
+    10,
+    "opt"
+   ],
+   [
+    "curry powder",
+    10,
+    "sub",
+    "curry_spice"
+   ],
+   [
+    "vegetable oil",
+    20,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "rice",
+    200,
+    "opt"
+   ]
+  ],
+  "steps": [
+   [
+    "Cook the {rice}.",
+    "rice"
+   ],
+   "Heat the {vegetable oil} in a pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   [
+    "Add the grated {ginger}.",
+    "ginger"
+   ],
+   "Stir in the {curry powder} for 1 minute.",
+   "FILL",
+   [
+    "Serve with the {rice}.",
+    "rice"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Chickpea Curry",
+    "aliases": [
+     "chana masala",
+     "chickpea masala"
+    ],
+    "extra": [
+     [
+      "canned chickpeas",
+      400,
+      "req"
+     ],
+     [
+      "coconut milk",
+      400,
+      "sub",
+      "curry_liquid"
+     ],
+     [
+      "canned tomatoes",
+      200,
+      "opt"
+     ],
+     [
+      "spinach",
+      80,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Add the {canned chickpeas} and {coconut milk}.",
+      [
+       "Add the {canned tomatoes}.",
+       "canned tomatoes"
+      ],
+      "Simmer for 20 minutes.",
+      [
+       "Stir in the {spinach} until wilted.",
+       "spinach"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Chicken Curry",
+    "aliases": [],
+    "total": 45,
+    "extra": [
+     [
+      "chicken thighs",
+      400,
+      "sub",
+      "chicken"
+     ],
+     [
+      "coconut milk",
+      400,
+      "sub",
+      "curry_liquid"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Add the diced {chicken thighs} and brown for 5 minutes.",
+      "Pour in the {coconut milk} and simmer for 25 minutes until the {chicken thighs} are cooked through."
+     ]
+    }
+   },
+   {
+    "name": "Vegetable Curry",
+    "aliases": [
+     "veggie curry",
+     "vegetable curry"
+    ],
+    "total": 40,
+    "extra": [
+     [
+      "potatoes",
+      2,
+      "req"
+     ],
+     [
+      "cauliflower",
+      300,
+      "opt"
+     ],
+     [
+      "frozen peas",
+      100,
+      "opt"
+     ],
+     [
+      "coconut milk",
+      400,
+      "sub",
+      "curry_liquid"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Add the diced {potatoes}.",
+      [
+       "Add the {cauliflower} florets.",
+       "cauliflower"
+      ],
+      "Pour in the {coconut milk} and simmer for 20 minutes until the {potatoes} are tender.",
+      [
+       "Stir in the {frozen peas}.",
+       "frozen peas"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Dal",
+  "aliases": [
+   "dal",
+   "dhal",
+   "lentil curry",
+   "daal"
+  ],
+  "defaults": {
+   "servings": 3,
+   "active": 10,
+   "total": 35,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "red lentils",
+    200,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "ginger",
+    10,
+    "opt"
+   ],
+   [
+    "ground turmeric",
+    2,
+    "req"
+   ],
+   [
+    "ground cumin",
+    2,
+    "opt"
+   ],
+   [
+    "canned tomatoes",
+    200,
+    "opt"
+   ],
+   [
+    "vegetable oil",
+    20,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Rinse the {red lentils}.",
+   "Heat the {vegetable oil} in a pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   [
+    "Add the grated {ginger}.",
+    "ginger"
+   ],
+   "Stir in the {ground turmeric}.",
+   [
+    "Stir in the {ground cumin}.",
+    "ground cumin"
+   ],
+   "Add the {red lentils} and about three times their volume of water.",
+   [
+    "Add the {canned tomatoes}.",
+    "canned tomatoes"
+   ],
+   "Simmer for 25 minutes, stirring, until thick; season with salt."
+  ],
+  "variants": [
+   {
+    "name": "Red Lentil Dal",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Burrito Bowl",
+  "aliases": [
+   "burrito bowl",
+   "rice and beans"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 30,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "rice",
+    150,
+    "sub",
+    "rice_side"
+   ],
+   [
+    "black beans",
+    240,
+    "sub",
+    "canned_beans"
+   ],
+   [
+    "sweetcorn",
+    100,
+    "opt"
+   ],
+   [
+    "avocados",
+    1,
+    "opt"
+   ],
+   [
+    "tomatoes",
+    1,
+    "opt"
+   ],
+   [
+    "limes",
+    1,
+    "opt"
+   ],
+   [
+    "ground cumin",
+    2,
+    "opt"
+   ],
+   [
+    "cheddar cheese",
+    40,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Cook the {rice}.",
+   "Warm the {black beans} in a small pan with a splash of water.",
+   [
+    "Season the beans with the {ground cumin}.",
+    "ground cumin"
+   ],
+   [
+    "Warm the {sweetcorn}.",
+    "sweetcorn"
+   ],
+   "Divide the {rice} and {black beans} between bowls.",
+   [
+    "Top with sliced {avocados}.",
+    "avocados"
+   ],
+   [
+    "Top with diced {tomatoes}.",
+    "tomatoes"
+   ],
+   [
+    "Top with grated {cheddar cheese}.",
+    "cheddar cheese"
+   ],
+   [
+    "Squeeze over the {limes}.",
+    "limes"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Burrito Bowl",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Couscous",
+  "aliases": [
+   "couscous",
+   "couscous salad"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "side"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "couscous",
+    150,
+    "req"
+   ],
+   [
+    "vegetable stock",
+    200,
+    "opt"
+   ],
+   [
+    "cucumbers",
+    1,
+    "opt"
+   ],
+   [
+    "cherry tomatoes",
+    100,
+    "opt"
+   ],
+   [
+    "canned chickpeas",
+    120,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ],
+   [
+    "mint",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   [
+    "Bring the {vegetable stock} to the boil (otherwise use boiling water).",
+    "vegetable stock"
+   ],
+   "Pour the same volume of boiling liquid as couscous over the {couscous}, cover and leave for 5 minutes.",
+   "Fluff with a fork and stir in the {olive oil}.",
+   [
+    "Add the diced {cucumbers}.",
+    "cucumbers"
+   ],
+   [
+    "Add the halved {cherry tomatoes}.",
+    "cherry tomatoes"
+   ],
+   [
+    "Add the drained {canned chickpeas}.",
+    "canned chickpeas"
+   ],
+   [
+    "Squeeze over the {lemons}.",
+    "lemons"
+   ],
+   [
+    "Scatter with chopped {mint}.",
+    "mint"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Vegetable Couscous",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Tomato Soup",
+  "aliases": [
+   "tomato soup"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 30,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned tomatoes",
+    800,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "vegetable stock",
+    500,
+    "sub",
+    "stock"
+   ],
+   [
+    "butter",
+    20,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "heavy cream",
+    50,
+    "opt"
+   ],
+   [
+    "basil",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Melt the {butter} in a pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "Add the {canned tomatoes} and {vegetable stock}.",
+   "Simmer for 15 minutes, then blend until smooth and season.",
+   [
+    "Stir in the {heavy cream}.",
+    "heavy cream"
+   ],
+   [
+    "Garnish with {basil}.",
+    "basil"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Tomato Soup",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Lentil Soup",
+  "aliases": [
+   "lentil soup"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 45,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "red lentils",
+    250,
+    "req"
+   ],
+   [
+    "carrots",
+    2,
+    "opt"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "celery",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "vegetable stock",
+    1000,
+    "sub",
+    "stock"
+   ],
+   [
+    "ground cumin",
+    3,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Heat the {olive oil} in a pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the diced {carrots}.",
+    "carrots"
+   ],
+   [
+    "Add the diced {celery}.",
+    "celery"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "Add the {red lentils} and {vegetable stock}.",
+   [
+    "Stir in the {ground cumin}.",
+    "ground cumin"
+   ],
+   "Simmer for 30 minutes until the {red lentils} are soft, then season.",
+   [
+    "Finish with a squeeze of the {lemons}.",
+    "lemons"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Lentil Soup",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Vegetable Soup",
+  "aliases": [
+   "vegetable soup",
+   "veggie soup",
+   "vegetable broth soup"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 40,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "vegetable stock",
+    1200,
+    "sub",
+    "stock"
+   ],
+   [
+    "onions",
+    1,
+    "req"
+   ],
+   [
+    "carrots",
+    2,
+    "req"
+   ],
+   [
+    "potatoes",
+    2,
+    "req"
+   ],
+   [
+    "celery",
+    2,
+    "opt"
+   ],
+   [
+    "zucchini",
+    1,
+    "opt"
+   ],
+   [
+    "green beans",
+    100,
+    "opt"
+   ],
+   [
+    "canned tomatoes",
+    200,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Heat the {olive oil} in a large pot and soften the chopped {onions}.",
+   "Add the diced {carrots} and {potatoes}.",
+   [
+    "Add the diced {celery}.",
+    "celery"
+   ],
+   "Pour in the {vegetable stock}.",
+   [
+    "Add the {canned tomatoes}.",
+    "canned tomatoes"
+   ],
+   "Simmer for 15 minutes.",
+   [
+    "Add the diced {zucchini}.",
+    "zucchini"
+   ],
+   [
+    "Add the chopped {green beans}.",
+    "green beans"
+   ],
+   "Simmer 10 minutes more and season."
+  ],
+  "variants": [
+   {
+    "name": "Vegetable Soup",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Chicken Noodle Soup",
+  "aliases": [
+   "chicken noodle soup",
+   "chicken soup"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 40,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "chicken breast",
+    300,
+    "sub",
+    "chicken"
+   ],
+   [
+    "chicken stock",
+    1200,
+    "req"
+   ],
+   [
+    "egg noodles",
+    120,
+    "sub",
+    "noodles"
+   ],
+   [
+    "carrots",
+    2,
+    "opt"
+   ],
+   [
+    "celery",
+    2,
+    "opt"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "parsley",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Bring the {chicken stock} to a simmer in a large pot.",
+   [
+    "Add the diced {onions}.",
+    "onions"
+   ],
+   [
+    "Add the sliced {carrots}.",
+    "carrots"
+   ],
+   [
+    "Add the sliced {celery}.",
+    "celery"
+   ],
+   "Add the {chicken breast} and poach for 15 minutes until cooked through.",
+   "Remove the {chicken breast}, shred it and return it to the pot.",
+   "Add the {egg noodles} and cook until tender.",
+   [
+    "Finish with chopped {parsley}.",
+    "parsley"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Chicken Noodle Soup",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Pumpkin Soup",
+  "aliases": [
+   "pumpkin soup",
+   "butternut squash soup",
+   "squash soup"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 40,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pumpkin",
+    800,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "vegetable stock",
+    800,
+    "sub",
+    "stock"
+   ],
+   [
+    "coconut milk",
+    100,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "ground nutmeg",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Heat the {olive oil} in a pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   "Add the cubed {pumpkin} and {vegetable stock}.",
+   "Simmer for 20 minutes until soft, then blend until smooth.",
+   [
+    "Stir in the {coconut milk}.",
+    "coconut milk"
+   ],
+   [
+    "Season with {ground nutmeg}.",
+    "ground nutmeg"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Pumpkin Soup",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Potato Soup",
+  "aliases": [
+   "potato soup"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 40,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "potatoes",
+    5,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "vegetable stock",
+    1000,
+    "sub",
+    "stock"
+   ],
+   [
+    "milk",
+    200,
+    "opt"
+   ],
+   [
+    "butter",
+    30,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "spring onions",
+    2,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Melt the {butter} in a pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   "Add the peeled, diced {potatoes} and {vegetable stock}.",
+   "Simmer for 20 minutes until the {potatoes} are soft.",
+   "Blend until smooth.",
+   [
+    "Stir in the {milk}.",
+    "milk"
+   ],
+   [
+    "Top with sliced {spring onions}.",
+    "spring onions"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Potato Soup",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Tacos",
+  "aliases": [
+   "tacos",
+   "taco"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "corn tortillas",
+    4,
+    "sub",
+    "tortillas"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "tomatoes",
+    1,
+    "opt"
+   ],
+   [
+    "lettuce",
+    1,
+    "opt"
+   ],
+   [
+    "limes",
+    1,
+    "opt"
+   ],
+   [
+    "cilantro",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "FILL",
+   "Warm the {corn tortillas} in a dry pan.",
+   "Fill the {corn tortillas}.",
+   [
+    "Top with finely chopped raw {onions}.",
+    "onions"
+   ],
+   [
+    "Top with diced {tomatoes}.",
+    "tomatoes"
+   ],
+   [
+    "Top with shredded {lettuce}.",
+    "lettuce"
+   ],
+   [
+    "Top with chopped {cilantro}.",
+    "cilantro"
+   ],
+   [
+    "Serve with wedges of the {limes}.",
+    "limes"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Beef Tacos",
+    "aliases": [
+     "ground beef tacos"
+    ],
+    "extra": [
+     [
+      "ground beef",
+      250,
+      "req"
+     ],
+     [
+      "ground cumin",
+      3,
+      "opt"
+     ],
+     [
+      "cheddar cheese",
+      60,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Brown the {ground beef} in a dry pan, breaking it up.",
+      [
+       "Season with the {ground cumin}.",
+       "ground cumin"
+      ],
+      [
+       "Grate the {cheddar cheese}.",
+       "cheddar cheese"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Black Bean Tacos",
+    "aliases": [
+     "bean tacos",
+     "vegan tacos"
+    ],
+    "extra": [
+     [
+      "black beans",
+      300,
+      "sub",
+      "canned_beans"
+     ],
+     [
+      "avocados",
+      1,
+      "opt"
+     ],
+     [
+      "ground cumin",
+      3,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Warm the {black beans} in a small pan.",
+      [
+       "Season with the {ground cumin}.",
+       "ground cumin"
+      ],
+      [
+       "Slice the {avocados}.",
+       "avocados"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Chicken Tacos",
+    "aliases": [],
+    "extra": [
+     [
+      "chicken thighs",
+      300,
+      "sub",
+      "chicken"
+     ],
+     [
+      "paprika",
+      3,
+      "opt"
+     ],
+     [
+      "vegetable oil",
+      15,
+      "sub",
+      "frying_oil"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Slice the {chicken thighs} and fry in the {vegetable oil} for 10 minutes until cooked through.",
+      [
+       "Season with the {paprika}.",
+       "paprika"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Fish Tacos",
+    "aliases": [],
+    "extra": [
+     [
+      "white fish fillets",
+      300,
+      "sub",
+      "white_fish_or_salmon"
+     ],
+     [
+      "vegetable oil",
+      15,
+      "sub",
+      "frying_oil"
+     ],
+     [
+      "cabbage",
+      100,
+      "opt"
+     ],
+     [
+      "sour cream",
+      60,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Pan-fry the {white fish fillets} in the {vegetable oil} for 3-4 minutes per side, then flake.",
+      [
+       "Shred the {cabbage}.",
+       "cabbage"
+      ],
+      [
+       "Serve with the {sour cream}.",
+       "sour cream"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Chili",
+  "aliases": [
+   "chili",
+   "chilli",
+   "chili con carne"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 20,
+   "total": 60,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned tomatoes",
+    400,
+    "req"
+   ],
+   [
+    "kidney beans",
+    400,
+    "sub",
+    "canned_beans"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "chili flakes",
+    2,
+    "sub",
+    "chili"
+   ],
+   [
+    "ground cumin",
+    3,
+    "opt"
+   ],
+   [
+    "vegetable oil",
+    20,
+    "sub",
+    "frying_oil"
+   ]
+  ],
+  "steps": [
+   "Heat the {vegetable oil} in a large pot.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "FILL",
+   "Stir in the {chili flakes}.",
+   [
+    "Stir in the {ground cumin}.",
+    "ground cumin"
+   ],
+   "Add the {canned tomatoes} and drained {kidney beans}.",
+   "Simmer for 40 minutes, stirring now and then."
+  ],
+  "variants": [
+   {
+    "name": "Chili con Carne",
+    "aliases": [
+     "beef chili"
+    ],
+    "extra": [
+     [
+      "ground beef",
+      500,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Add the {ground beef} and brown it."
+    }
+   },
+   {
+    "name": "Vegetarian Bean Chili",
+    "aliases": [
+     "veggie chili",
+     "bean chili",
+     "vegetarian chili"
+    ],
+    "extra": [
+     [
+      "black beans",
+      400,
+      "sub",
+      "canned_beans"
+     ],
+     [
+      "bell peppers",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      [
+       "Add the diced {bell peppers}.",
+       "bell peppers"
+      ],
+      "Add the drained {black beans}."
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Roast Chicken",
+  "aliases": [
+   "roast chicken",
+   "roasted chicken",
+   "chicken and potatoes"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 60,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "chicken thighs",
+    500,
+    "sub",
+    "chicken"
+   ],
+   [
+    "olive oil",
+    30,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "garlic",
+    3,
+    "opt"
+   ],
+   [
+    "paprika",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 200C.",
+   "FILL_1",
+   "Rub the {chicken thighs} with the {olive oil}, salt and pepper.",
+   [
+    "Rub with the {paprika}.",
+    "paprika"
+   ],
+   [
+    "Add the whole {garlic} cloves to the tray.",
+    "garlic"
+   ],
+   "FILL_2",
+   "Roast for 40-45 minutes until the {chicken thighs} are cooked through."
+  ],
+  "variants": [
+   {
+    "name": "Roast Chicken and Potatoes",
+    "aliases": [
+     "chicken and potato traybake"
+    ],
+    "extra": [
+     [
+      "potatoes",
+      4,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL_1": "Cut the {potatoes} into wedges and spread on a tray."
+    }
+   },
+   {
+    "name": "Sheet Pan Chicken and Vegetables",
+    "aliases": [
+     "chicken traybake",
+     "sheet pan chicken"
+    ],
+    "extra": [
+     [
+      "zucchini",
+      1,
+      "sub",
+      "roast_veg"
+     ],
+     [
+      "bell peppers",
+      1,
+      "sub",
+      "roast_veg2"
+     ],
+     [
+      "onions",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL_2": [
+      "Add the chopped {zucchini} and {bell peppers} around the {chicken thighs}.",
+      [
+       "Add the {onions} cut into wedges.",
+       "onions"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Breaded Chicken",
+  "aliases": [
+   "breaded chicken",
+   "chicken schnitzel",
+   "schnitzel",
+   "chicken cutlets"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 25,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "chicken breast",
+    300,
+    "req"
+   ],
+   [
+    "eggs",
+    1,
+    "req"
+   ],
+   [
+    "breadcrumbs",
+    80,
+    "req"
+   ],
+   [
+    "all-purpose flour",
+    30,
+    "sub",
+    "flour"
+   ],
+   [
+    "vegetable oil",
+    60,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Slice the {chicken breast} horizontally into thin cutlets.",
+   "Dust with the {all-purpose flour}, dip in the beaten {eggs}, then coat in the {breadcrumbs}.",
+   "Fry in the {vegetable oil} for 3-4 minutes per side until golden and cooked through.",
+   [
+    "Serve with wedges of the {lemons}.",
+    "lemons"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Chicken Schnitzel",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Salmon",
+  "aliases": [
+   "salmon",
+   "salmon fillet"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "salmon",
+    300,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    15,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Baked Salmon",
+    "aliases": [
+     "oven salmon",
+     "oven-baked salmon"
+    ],
+    "fill": {
+     "FILL": [
+      "Preheat the oven to 200C.",
+      "Place the {salmon} on a tray and brush with the {olive oil}.",
+      [
+       "Rub with minced {garlic}.",
+       "garlic"
+      ],
+      [
+       "Top with slices of the {lemons}.",
+       "lemons"
+      ],
+      "Season and bake for 12-15 minutes."
+     ]
+    }
+   },
+   {
+    "name": "Pan-Seared Salmon",
+    "aliases": [
+     "pan fried salmon",
+     "seared salmon"
+    ],
+    "method": "stovetop",
+    "total": 15,
+    "fill": {
+     "FILL": [
+      "Pat the {salmon} dry and season.",
+      "Heat the {olive oil} in a pan over medium-high heat.",
+      "Cook skin-side down for 4 minutes, then flip and cook 3 minutes more.",
+      [
+       "Add the sliced {garlic} for the last minute.",
+       "garlic"
+      ],
+      [
+       "Squeeze over the {lemons}.",
+       "lemons"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Teriyaki Salmon",
+    "aliases": [
+     "salmon teriyaki"
+    ],
+    "method": "stovetop",
+    "total": 20,
+    "extra": [
+     [
+      "soy sauce",
+      30,
+      "req"
+     ],
+     [
+      "honey",
+      20,
+      "sub",
+      "liquid_sweetener"
+     ],
+     [
+      "cooked rice",
+      300,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Mix the {soy sauce} and {honey}.",
+      [
+       "Add the minced {garlic} to the sauce.",
+       "garlic"
+      ],
+      "Sear the {salmon} in the {olive oil} for 4 minutes per side.",
+      "Pour in the sauce and let it bubble and glaze for 1 minute.",
+      [
+       "Serve with the warmed {cooked rice}.",
+       "cooked rice"
+      ],
+      [
+       "Serve with wedges of the {lemons}.",
+       "lemons"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Baked Fish",
+  "aliases": [
+   "baked fish",
+   "baked cod",
+   "fish fillet"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "white fish fillets",
+    300,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ],
+   [
+    "butter",
+    20,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "parsley",
+    5,
+    "opt"
+   ],
+   [
+    "garlic",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 200C.",
+   "Place the {white fish fillets} in a baking dish and dot with the {butter}.",
+   [
+    "Add the minced {garlic}.",
+    "garlic"
+   ],
+   "Squeeze over the {lemons}, season and bake for 15 minutes.",
+   [
+    "Sprinkle with chopped {parsley}.",
+    "parsley"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Baked Lemon Cod",
+    "aliases": [
+     "lemon baked fish"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "Garlic Shrimp",
+  "aliases": [
+   "garlic shrimp",
+   "garlic butter shrimp",
+   "gambas al ajillo",
+   "garlic prawns"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "shrimp",
+    300,
+    "req"
+   ],
+   [
+    "garlic",
+    4,
+    "req"
+   ],
+   [
+    "butter",
+    30,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "chili flakes",
+    1,
+    "opt"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ],
+   [
+    "parsley",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Melt the {butter} in a pan over medium heat.",
+   "Add the sliced {garlic} and cook for 1 minute.",
+   [
+    "Add the {chili flakes}.",
+    "chili flakes"
+   ],
+   "Add the {shrimp} and cook for 2 minutes per side until pink.",
+   [
+    "Squeeze over the {lemons}.",
+    "lemons"
+   ],
+   [
+    "Scatter with chopped {parsley}.",
+    "parsley"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Garlic Butter Shrimp",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Meatballs",
+  "aliases": [
+   "meatballs",
+   "meatballs in tomato sauce"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 25,
+   "total": 45,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "ground beef",
+    500,
+    "req"
+   ],
+   [
+    "breadcrumbs",
+    50,
+    "opt"
+   ],
+   [
+    "eggs",
+    1,
+    "opt"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "canned tomatoes",
+    800,
+    "req"
+   ],
+   [
+    "olive oil",
+    20,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "parmesan",
+    30,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Mix the {ground beef} with salt and pepper.",
+   [
+    "Mix in the {breadcrumbs}.",
+    "breadcrumbs"
+   ],
+   [
+    "Mix in the beaten {eggs}.",
+    "eggs"
+   ],
+   [
+    "Mix in the grated {parmesan}.",
+    "parmesan"
+   ],
+   "Shape into walnut-sized balls.",
+   "Brown the meatballs in the {olive oil} and set aside.",
+   [
+    "Soften the chopped {onions} in the same pan.",
+    "onions"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "Add the {canned tomatoes}, return the meatballs and simmer for 20 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Meatballs in Tomato Sauce",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Steak",
+  "aliases": [
+   "steak",
+   "pan-seared steak"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 20,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "beef steak",
+    400,
+    "req"
+   ],
+   [
+    "vegetable oil",
+    15,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "butter",
+    20,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Bring the {beef steak} to room temperature and season generously.",
+   "Heat the {vegetable oil} in a heavy pan until smoking.",
+   "Sear the {beef steak} for 3 minutes per side for medium-rare.",
+   [
+    "Add the {butter} and baste for the last minute.",
+    "butter"
+   ],
+   [
+    "Add the crushed {garlic} to the pan for the last minute.",
+    "garlic"
+   ],
+   "Rest for 5 minutes before slicing."
+  ],
+  "variants": [
+   {
+    "name": "Pan-Seared Steak",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Sausages and Mash",
+  "aliases": [
+   "sausages and mash",
+   "bangers and mash",
+   "sausage and mash"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 35,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "sausages",
+    4,
+    "req"
+   ],
+   [
+    "potatoes",
+    4,
+    "req"
+   ],
+   [
+    "butter",
+    30,
+    "req"
+   ],
+   [
+    "milk",
+    80,
+    "sub",
+    "milk"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Boil the peeled, chopped {potatoes} in salted water for 15 minutes until tender.",
+   "Meanwhile fry the {sausages} over medium heat for 15 minutes, turning, until cooked through.",
+   [
+    "Fry the sliced {onions} alongside until soft.",
+    "onions"
+   ],
+   "Drain the {potatoes} and mash with the {butter} and {milk}.",
+   "Serve the {sausages} on the mash."
+  ],
+  "variants": [
+   {
+    "name": "Sausages and Mash",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Stuffed Peppers",
+  "aliases": [
+   "stuffed peppers",
+   "stuffed bell peppers"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 55,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bell peppers",
+    2,
+    "req"
+   ],
+   [
+    "cooked rice",
+    200,
+    "req"
+   ],
+   [
+    "canned tomatoes",
+    200,
+    "req"
+   ],
+   [
+    "cheddar cheese",
+    60,
+    "sub",
+    "melting_cheese"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "black beans",
+    120,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 190C.",
+   "Halve the {bell peppers} and remove the seeds.",
+   [
+    "Soften the chopped {onions} in a pan.",
+    "onions"
+   ],
+   "Mix the {cooked rice} with the {canned tomatoes} and season.",
+   [
+    "Stir in the {black beans}.",
+    "black beans"
+   ],
+   "Fill the peppers, top with the {cheddar cheese} and bake for 30 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Stuffed Peppers",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Potatoes",
+  "aliases": [
+   "potatoes",
+   "potato side"
+  ],
+  "defaults": {
+   "servings": 3,
+   "active": 15,
+   "total": 30,
+   "taste": "savory",
+   "meals": [
+    "side"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "potatoes",
+    5,
+    "req"
+   ]
+  ],
+  "steps": [
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Mashed Potatoes",
+    "aliases": [
+     "mashed potato",
+     "mash",
+     "potato mash"
+    ],
+    "extra": [
+     [
+      "butter",
+      50,
+      "sub",
+      "cooking_fat"
+     ],
+     [
+      "milk",
+      150,
+      "sub",
+      "milk"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Peel and chop the {potatoes}.",
+      "Boil in salted water until tender, about 15 minutes.",
+      "Drain and mash with the {butter} and warm {milk}; season."
+     ]
+    }
+   },
+   {
+    "name": "Roast Potatoes",
+    "aliases": [
+     "roasted potatoes",
+     "oven potatoes",
+     "potato wedges"
+    ],
+    "method": "oven",
+    "total": 50,
+    "extra": [
+     [
+      "olive oil",
+      30,
+      "sub",
+      "frying_oil"
+     ],
+     [
+      "garlic",
+      3,
+      "opt"
+     ],
+     [
+      "dried thyme",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Preheat the oven to 210C.",
+      "Cut the {potatoes} into chunks and toss with the {olive oil}, salt and pepper.",
+      [
+       "Add the whole {garlic} cloves.",
+       "garlic"
+      ],
+      [
+       "Sprinkle with {dried thyme}.",
+       "dried thyme"
+      ],
+      "Roast for 40 minutes, turning once, until crisp."
+     ]
+    }
+   },
+   {
+    "name": "Potato Pancakes",
+    "aliases": [
+     "latkes",
+     "latke",
+     "potato latkes",
+     "hash browns"
+    ],
+    "servings": 2,
+    "total": 35,
+    "active": 30,
+    "extra": [
+     [
+      "onions",
+      1,
+      "opt"
+     ],
+     [
+      "eggs",
+      1,
+      "req"
+     ],
+     [
+      "all-purpose flour",
+      20,
+      "sub",
+      "flour"
+     ],
+     [
+      "vegetable oil",
+      60,
+      "sub",
+      "frying_oil"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Grate the {potatoes}, squeeze out the liquid.",
+      [
+       "Grate in the {onions}.",
+       "onions"
+      ],
+      "Mix with the beaten {eggs}, {all-purpose flour} and salt.",
+      "Fry spoonfuls in the {vegetable oil} for 3-4 minutes per side until crisp and golden."
+     ]
+    }
+   },
+   {
+    "name": "Baked Potato with Cheese",
+    "aliases": [
+     "baked potato",
+     "jacket potato",
+     "baked potatoes"
+    ],
+    "servings": 2,
+    "method": "oven",
+    "active": 10,
+    "total": 70,
+    "base": [
+     [
+      "potatoes",
+      2,
+      "req"
+     ],
+     [
+      "cheddar cheese",
+      60,
+      "sub",
+      "melting_cheese"
+     ],
+     [
+      "butter",
+      20,
+      "opt"
+     ],
+     [
+      "sour cream",
+      40,
+      "opt"
+     ]
+    ],
+    "meals": [
+     "main",
+     "side"
+    ],
+    "fill": {
+     "FILL": [
+      "Preheat the oven to 200C.",
+      "Prick the {potatoes} and bake for 60 minutes until soft.",
+      "Split open and fill with the {cheddar cheese}.",
+      [
+       "Add the {butter}.",
+       "butter"
+      ],
+      [
+       "Top with the {sour cream}.",
+       "sour cream"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Roasted Vegetables",
+  "aliases": [
+   "roasted vegetables",
+   "roast vegetables",
+   "oven roasted vegetables"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 40,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "side"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "zucchini",
+    1,
+    "sub",
+    "roast_veg"
+   ],
+   [
+    "bell peppers",
+    1,
+    "sub",
+    "roast_veg2"
+   ],
+   [
+    "carrots",
+    2,
+    "opt"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    30,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 210C.",
+   "Chop the {zucchini} and {bell peppers} into chunks.",
+   [
+    "Chop the {carrots}.",
+    "carrots"
+   ],
+   [
+    "Cut the {onions} into wedges.",
+    "onions"
+   ],
+   "Toss with the {olive oil}, salt and pepper.",
+   "Roast for 30 minutes, turning once."
+  ],
+  "variants": [
+   {
+    "name": "Roasted Vegetables",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Ratatouille",
+  "aliases": [
+   "ratatouille"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 25,
+   "total": 60,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggplant",
+    1,
+    "req"
+   ],
+   [
+    "zucchini",
+    2,
+    "req"
+   ],
+   [
+    "bell peppers",
+    1,
+    "req"
+   ],
+   [
+    "canned tomatoes",
+    400,
+    "sub",
+    "tomato_base"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "olive oil",
+    40,
+    "req"
+   ],
+   [
+    "basil",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Dice the {eggplant}, {zucchini} and {bell peppers}.",
+   "Heat the {olive oil} in a large pan.",
+   [
+    "Soften the chopped {onions}.",
+    "onions"
+   ],
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   "Add the vegetables and cook for 10 minutes.",
+   "Add the {canned tomatoes} and simmer for 30 minutes.",
+   [
+    "Stir in torn {basil}.",
+    "basil"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Ratatouille",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Frittata",
+  "aliases": [
+   "frittata"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 35,
+   "taste": "savory",
+   "meals": [
+    "breakfast",
+    "main"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggs",
+    6,
+    "req"
+   ],
+   [
+    "olive oil",
+    15,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "milk",
+    50,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 190C.",
+   "Beat the {eggs} with salt and pepper.",
+   [
+    "Whisk in the {milk}.",
+    "milk"
+   ],
+   "FILL",
+   "Grease an ovenproof pan with the {olive oil} and pour in the {eggs}.",
+   "Bake for 15-20 minutes until set."
+  ],
+  "variants": [
+   {
+    "name": "Spinach and Feta Frittata",
+    "aliases": [
+     "spinach frittata",
+     "feta frittata"
+    ],
+    "extra": [
+     [
+      "spinach",
+      100,
+      "sub",
+      "leafy_greens"
+     ],
+     [
+      "feta cheese",
+      80,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Wilt the {spinach} in the pan, then scatter it and the crumbled {feta cheese} evenly."
+    }
+   },
+   {
+    "name": "Potato Frittata",
+    "aliases": [
+     "spanish omelette",
+     "tortilla espanola",
+     "spanish tortilla"
+    ],
+    "total": 45,
+    "extra": [
+     [
+      "potatoes",
+      3,
+      "req"
+     ],
+     [
+      "onions",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Slice the {potatoes} thinly and fry gently in the pan for 12 minutes until tender.",
+      [
+       "Add the sliced {onions}.",
+       "onions"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Tofu Scramble",
+  "aliases": [
+   "tofu scramble",
+   "scrambled tofu",
+   "vegan scramble"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "breakfast",
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "tofu",
+    200,
+    "req"
+   ],
+   [
+    "olive oil",
+    10,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "ground turmeric",
+    1,
+    "req"
+   ],
+   [
+    "spinach",
+    30,
+    "opt"
+   ],
+   [
+    "spring onions",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Crumble the {tofu} with your hands.",
+   "Heat the {olive oil} in a pan over medium heat.",
+   "Add the {tofu} and {ground turmeric} and fry for 5 minutes, stirring.",
+   [
+    "Stir in the {spinach} until wilted.",
+    "spinach"
+   ],
+   [
+    "Top with sliced {spring onions}.",
+    "spring onions"
+   ],
+   "Season with salt and pepper and serve."
+  ],
+  "variants": [
+   {
+    "name": "Tofu Scramble",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Pizza",
+  "aliases": [
+   "pizza",
+   "homemade pizza"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 30,
+   "total": 120,
+   "passive": "1 hour for the dough to rise",
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "mozzarella",
+    125,
+    "sub",
+    "melting_cheese"
+   ],
+   [
+    "basil",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Margherita Pizza",
+    "aliases": [
+     "pizza margherita",
+     "cheese pizza"
+    ],
+    "extra": [
+     [
+      "all-purpose flour",
+      250,
+      "req"
+     ],
+     [
+      "dry yeast",
+      5,
+      "req"
+     ],
+     [
+      "olive oil",
+      15,
+      "opt"
+     ],
+     [
+      "canned tomatoes",
+      150,
+      "sub",
+      "tomato_base"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Mix the {all-purpose flour}, {dry yeast}, a pinch of salt and enough warm water (about 2/3 of the flour weight) into a soft dough.",
+      [
+       "Knead in the {olive oil}.",
+       "olive oil"
+      ],
+      "Knead 8 minutes, cover and leave to rise for 1 hour.",
+      "Preheat the oven to 250C.",
+      "Stretch the dough thin, spread with the {canned tomatoes} and top with torn {mozzarella}.",
+      "Bake for 10-12 minutes until blistered.",
+      [
+       "Top with {basil}.",
+       "basil"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Pita Pizza",
+    "aliases": [
+     "pita bread pizza",
+     "quick pizza"
+    ],
+    "active": 10,
+    "total": 20,
+    "passive": null,
+    "extra": [
+     [
+      "pita bread",
+      2,
+      "req"
+     ],
+     [
+      "tomato paste",
+      30,
+      "sub",
+      "tomato_base"
+     ],
+     [
+      "dried oregano",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Preheat the oven to 220C.",
+      "Spread the {pita bread} with the {tomato paste}.",
+      "Top with the {mozzarella}.",
+      [
+       "Sprinkle with {dried oregano}.",
+       "dried oregano"
+      ],
+      "Bake for 8-10 minutes until the {mozzarella} bubbles.",
+      [
+       "Top with {basil}.",
+       "basil"
+      ]
+     ]
+    }
+   }
+  ]
+ }
+]

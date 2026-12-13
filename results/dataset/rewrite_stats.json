@@ -1,0 +1,48 @@
+{
+  "attempted": 4101,
+  "accepted": 3091,
+  "rejected": 1010,
+  "unique_accepted_frames": 1234,
+  "most_common_accepted_frames": [
+    [
+      "I've got [[PANTRY]]. Can I make [[DISH]] [[SERVINGS]] with what I've got? [[RULES]]",
+      35
+    ],
+    [
+      "I only have [[PANTRY]]. Can I make [[DISH]] [[SERVINGS]] with what I've got? [[RULES]]",
+      34
+    ],
+    [
+      "I've got [[PANTRY]]. Would it be possible to make [[DISH]] [[SERVINGS]] using only these ingredients? [[RULES]]",
+      30
+    ],
+    [
+      "Here's what I have: [[PANTRY]]. Would these ingredients work for [[DISH]] [[SERVINGS]]? [[RULES]]",
+      27
+    ],
+    [
+      "This is what I have on hand: [[PANTRY]]. Would it be possible to make [[DISH]] [[SERVINGS]] using only these ingredients? [[RULES]]",
+      27
+    ],
+    [
+      "I only have [[PANTRY]]. Would it be possible to make [[DISH]] [[SERVINGS]] using only these ingredients? [[RULES]]",
+      25
+    ],
+    [
+      "I only have [[PANTRY]]. I'd like a recipe [[SERVINGS]] using just what I've got. Any suggestions? [[RULES]]",
+      25
+    ],
+    [
+      "I only have [[PANTRY]]. Do I have enough to make [[DISH]] [[SERVINGS]]? [[RULES]]",
+      23
+    ],
+    [
+      "I've got [[PANTRY]]. Would these ingredients work for [[DISH]] [[SERVINGS]]? [[RULES]]",
+      22
+    ],
+    [
+      "This is what I have on hand: [[PANTRY]]. Would these ingredients work for [[DISH]] [[SERVINGS]]? [[RULES]]",
+      22
+    ]
+  ]
+}

@@ -1,0 +1,989 @@
+[
+ {
+  "family": "Brownies",
+  "aliases": [
+   "brownies",
+   "brownie",
+   "chocolate brownies"
+  ],
+  "defaults": {
+   "servings": 8,
+   "active": 20,
+   "total": 45,
+   "taste": "sweet",
+   "meals": [
+    "dessert"
+   ],
+   "method": "oven",
+   "scalable": false
+  },
+  "base": [
+   [
+    "butter",
+    120,
+    "req"
+   ],
+   [
+    "sugar",
+    200,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "all-purpose flour",
+    70,
+    "sub",
+    "flour"
+   ],
+   [
+    "cocoa powder",
+    40,
+    "req"
+   ],
+   [
+    "dark chocolate",
+    100,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 180C and line a 20 cm tin.",
+   "Melt the {butter}.",
+   [
+    "Melt the {dark chocolate} with the {butter}.",
+    "dark chocolate"
+   ],
+   "Whisk in the {sugar} and {eggs}.",
+   "Fold in the {all-purpose flour} and {cocoa powder}.",
+   "Pour into the tin and bake for 25 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Chocolate Brownies",
+    "aliases": [
+     "fudgy brownies"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "Banana Bread",
+  "aliases": [
+   "banana bread",
+   "banana loaf",
+   "banana cake"
+  ],
+  "defaults": {
+   "servings": 8,
+   "active": 15,
+   "total": 70,
+   "taste": "sweet",
+   "meals": [
+    "dessert",
+    "breakfast"
+   ],
+   "method": "oven",
+   "scalable": false
+  },
+  "base": [
+   [
+    "bananas",
+    3,
+    "req"
+   ],
+   [
+    "all-purpose flour",
+    200,
+    "sub",
+    "flour"
+   ],
+   [
+    "sugar",
+    100,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "butter",
+    80,
+    "sub",
+    "baking_fat"
+   ],
+   [
+    "baking powder",
+    8,
+    "sub",
+    "leavening"
+   ],
+   [
+    "walnuts",
+    50,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 175C and line a loaf tin.",
+   "Mash the {bananas} and mix with the melted {butter}, {sugar} and {eggs}.",
+   "Fold in the {all-purpose flour} and {baking powder}.",
+   [
+    "Fold in the chopped {walnuts}.",
+    "walnuts"
+   ],
+   "Pour into the tin and bake for about 55 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Banana Bread",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Crumble",
+  "aliases": [
+   "crumble",
+   "fruit crumble"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 50,
+   "taste": "sweet",
+   "meals": [
+    "dessert"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "all-purpose flour",
+    100,
+    "sub",
+    "flour"
+   ],
+   [
+    "butter",
+    80,
+    "req"
+   ],
+   [
+    "sugar",
+    80,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "rolled oats",
+    50,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 190C.",
+   "FILL",
+   "Rub the {all-purpose flour}, {butter} and remaining {sugar} into crumbs.",
+   [
+    "Stir in the {rolled oats}.",
+    "rolled oats"
+   ],
+   "Scatter over the fruit and bake for 35 minutes until golden."
+  ],
+  "variants": [
+   {
+    "name": "Apple Crumble",
+    "aliases": [
+     "apple crisp"
+    ],
+    "extra": [
+     [
+      "apples",
+      4,
+      "req"
+     ],
+     [
+      "ground cinnamon",
+      3,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Slice the {apples}, toss with half the {sugar} and place in a dish.",
+      [
+       "Toss in the {ground cinnamon}.",
+       "ground cinnamon"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Berry Crumble",
+    "aliases": [
+     "berry crisp",
+     "mixed berry crumble"
+    ],
+    "extra": [
+     [
+      "mixed berries",
+      400,
+      "sub",
+      "berries"
+     ]
+    ],
+    "fill": {
+     "FILL": "Toss the {mixed berries} with half the {sugar} and place in a dish."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Cookies",
+  "aliases": [
+   "cookies",
+   "cookie",
+   "biscuits"
+  ],
+  "defaults": {
+   "servings": 12,
+   "active": 20,
+   "total": 35,
+   "taste": "sweet",
+   "meals": [
+    "dessert",
+    "snack"
+   ],
+   "method": "oven",
+   "scalable": false
+  },
+  "base": [
+   [
+    "all-purpose flour",
+    200,
+    "sub",
+    "flour"
+   ],
+   [
+    "butter",
+    115,
+    "sub",
+    "baking_fat"
+   ],
+   [
+    "sugar",
+    100,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "eggs",
+    1,
+    "req"
+   ],
+   [
+    "baking soda",
+    3,
+    "sub",
+    "leavening"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 180C and line two trays.",
+   "Beat the softened {butter} with the {sugar} until creamy, then beat in the {eggs}.",
+   "Mix in the {all-purpose flour} and {baking soda}.",
+   "FILL",
+   "Drop spoonfuls on the trays and bake for 10-12 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Chocolate Chip Cookies",
+    "aliases": [
+     "choc chip cookies",
+     "chocolate chip cookie"
+    ],
+    "extra": [
+     [
+      "dark chocolate",
+      150,
+      "req"
+     ],
+     [
+      "vanilla extract",
+      5,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Fold in the chopped {dark chocolate}.",
+      [
+       "Add the {vanilla extract}.",
+       "vanilla extract"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Oatmeal Raisin Cookies",
+    "aliases": [
+     "oat raisin cookies",
+     "oatmeal cookies"
+    ],
+    "extra": [
+     [
+      "rolled oats",
+      120,
+      "req"
+     ],
+     [
+      "raisins",
+      100,
+      "req"
+     ],
+     [
+      "ground cinnamon",
+      2,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Fold in the {rolled oats} and {raisins}.",
+      [
+       "Add the {ground cinnamon}.",
+       "ground cinnamon"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Peanut Butter Cookies",
+    "aliases": [
+     "pb cookies"
+    ],
+    "base": [
+     [
+      "peanut butter",
+      250,
+      "req"
+     ],
+     [
+      "sugar",
+      150,
+      "sub",
+      "dry_sugar"
+     ],
+     [
+      "eggs",
+      1,
+      "req"
+     ]
+    ],
+    "total": 25,
+    "active": 10,
+    "steps": [
+     "Preheat the oven to 180C and line a tray.",
+     "Mix the {peanut butter}, {sugar} and {eggs} into a dough.",
+     "Roll into balls, flatten with a fork and bake for 10-12 minutes."
+    ]
+   }
+  ]
+ },
+ {
+  "family": "Muffins",
+  "aliases": [
+   "muffins",
+   "muffin"
+  ],
+  "defaults": {
+   "servings": 12,
+   "active": 15,
+   "total": 40,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "dessert",
+    "snack"
+   ],
+   "method": "oven",
+   "scalable": false
+  },
+  "base": [
+   [
+    "all-purpose flour",
+    250,
+    "sub",
+    "flour"
+   ],
+   [
+    "sugar",
+    120,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "milk",
+    200,
+    "sub",
+    "milk"
+   ],
+   [
+    "vegetable oil",
+    80,
+    "sub",
+    "baking_fat"
+   ],
+   [
+    "baking powder",
+    10,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 190C and line a muffin tin.",
+   "Mix the {all-purpose flour}, {sugar} and {baking powder}.",
+   "Whisk the {eggs}, {milk} and {vegetable oil} and stir into the dry ingredients until just combined.",
+   "FILL",
+   "Divide between the cases and bake for 20-22 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Blueberry Muffins",
+    "aliases": [
+     "blueberry muffin"
+    ],
+    "extra": [
+     [
+      "blueberries",
+      150,
+      "sub",
+      "berries"
+     ]
+    ],
+    "fill": {
+     "FILL": "Fold in the {blueberries}."
+    }
+   },
+   {
+    "name": "Banana Muffins",
+    "aliases": [
+     "banana muffin"
+    ],
+    "extra": [
+     [
+      "bananas",
+      2,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Fold in the mashed {bananas}."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Mug Cake",
+  "aliases": [
+   "mug cake",
+   "microwave cake"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 5,
+   "total": 5,
+   "taste": "sweet",
+   "meals": [
+    "dessert"
+   ],
+   "method": "microwave",
+   "scalable": true
+  },
+  "base": [
+   [
+    "all-purpose flour",
+    30,
+    "sub",
+    "flour"
+   ],
+   [
+    "sugar",
+    25,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "cocoa powder",
+    10,
+    "req"
+   ],
+   [
+    "milk",
+    45,
+    "sub",
+    "milk"
+   ],
+   [
+    "vegetable oil",
+    15,
+    "sub",
+    "baking_fat"
+   ],
+   [
+    "baking powder",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Mix the {all-purpose flour}, {sugar} and {cocoa powder} in a large mug.",
+   [
+    "Add the {baking powder}.",
+    "baking powder"
+   ],
+   "Stir in the {milk} and {vegetable oil} until smooth.",
+   "Microwave on high for 70-90 seconds."
+  ],
+  "variants": [
+   {
+    "name": "Chocolate Mug Cake",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Yogurt Cake",
+  "aliases": [
+   "yogurt cake",
+   "yoghurt cake"
+  ],
+  "defaults": {
+   "servings": 8,
+   "active": 15,
+   "total": 55,
+   "taste": "sweet",
+   "meals": [
+    "dessert",
+    "breakfast"
+   ],
+   "method": "oven",
+   "scalable": false
+  },
+  "base": [
+   [
+    "plain yogurt",
+    125,
+    "req"
+   ],
+   [
+    "all-purpose flour",
+    250,
+    "sub",
+    "flour"
+   ],
+   [
+    "sugar",
+    200,
+    "sub",
+    "dry_sugar"
+   ],
+   [
+    "eggs",
+    3,
+    "req"
+   ],
+   [
+    "vegetable oil",
+    100,
+    "sub",
+    "baking_fat"
+   ],
+   [
+    "baking powder",
+    10,
+    "sub",
+    "leavening"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 180C and grease a loaf tin.",
+   "Whisk the {plain yogurt}, {sugar}, {eggs} and {vegetable oil}.",
+   [
+    "Add the grated zest of the {lemons}.",
+    "lemons"
+   ],
+   "Fold in the {all-purpose flour} and {baking powder}.",
+   "Pour into the tin and bake for 40 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Yogurt Cake",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Rice Pudding",
+  "aliases": [
+   "rice pudding"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 10,
+   "total": 45,
+   "taste": "sweet",
+   "meals": [
+    "dessert"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "arborio rice",
+    100,
+    "sub",
+    "pudding_rice"
+   ],
+   [
+    "milk",
+    800,
+    "sub",
+    "milk"
+   ],
+   [
+    "sugar",
+    60,
+    "sub",
+    "any_sweetener"
+   ],
+   [
+    "vanilla extract",
+    5,
+    "opt"
+   ],
+   [
+    "ground cinnamon",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Put the {arborio rice}, {milk} and {sugar} in a pan.",
+   [
+    "Add the {vanilla extract}.",
+    "vanilla extract"
+   ],
+   "Simmer gently for 35 minutes, stirring often, until thick and creamy.",
+   [
+    "Dust with {ground cinnamon}.",
+    "ground cinnamon"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Rice Pudding",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Crepes",
+  "aliases": [
+   "crepes",
+   "crepe",
+   "crêpes"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 25,
+   "total": 25,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "dessert"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "all-purpose flour",
+    100,
+    "sub",
+    "flour"
+   ],
+   [
+    "milk",
+    250,
+    "sub",
+    "milk"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "butter",
+    20,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Whisk the {all-purpose flour}, {eggs}, {milk} and a pinch of salt into a thin batter.",
+   "Heat a little {butter} in a frying pan.",
+   "Pour in a thin layer of batter, swirl and cook 1 minute per side.",
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Sweet Crepes",
+    "aliases": [
+     "sugar crepes",
+     "lemon sugar crepes"
+    ],
+    "extra": [
+     [
+      "sugar",
+      20,
+      "sub",
+      "any_sweetener"
+     ],
+     [
+      "lemons",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Sprinkle with the {sugar}.",
+      [
+       "Squeeze over the {lemons}.",
+       "lemons"
+      ],
+      "Fold and serve."
+     ]
+    }
+   },
+   {
+    "name": "Ham and Cheese Crepes",
+    "aliases": [
+     "savory crepes",
+     "ham cheese crepes"
+    ],
+    "taste": "savory",
+    "meals": [
+     "breakfast",
+     "main"
+    ],
+    "extra": [
+     [
+      "ham",
+      80,
+      "req"
+     ],
+     [
+      "cheddar cheese",
+      60,
+      "sub",
+      "melting_cheese"
+     ]
+    ],
+    "fill": {
+     "FILL": "Fill each crepe with {ham} and {cheddar cheese}, fold and warm until melted."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Baked Apples",
+  "aliases": [
+   "baked apples",
+   "baked apple"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 45,
+   "taste": "sweet",
+   "meals": [
+    "dessert"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "apples",
+    2,
+    "req"
+   ],
+   [
+    "honey",
+    20,
+    "sub",
+    "any_sweetener"
+   ],
+   [
+    "ground cinnamon",
+    2,
+    "opt"
+   ],
+   [
+    "walnuts",
+    20,
+    "opt"
+   ],
+   [
+    "butter",
+    10,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 180C.",
+   "Core the {apples} and place them in a dish.",
+   "Fill with the {honey}.",
+   [
+    "Add the chopped {walnuts}.",
+    "walnuts"
+   ],
+   [
+    "Add the {ground cinnamon}.",
+    "ground cinnamon"
+   ],
+   [
+    "Top each with a little {butter}.",
+    "butter"
+   ],
+   "Bake for 35 minutes until soft."
+  ],
+  "variants": [
+   {
+    "name": "Baked Apples",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Banana Nice Cream",
+  "aliases": [
+   "nice cream",
+   "banana ice cream",
+   "banana nice cream"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 5,
+   "total": 5,
+   "taste": "sweet",
+   "meals": [
+    "dessert",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "frozen bananas",
+    3,
+    "req"
+   ],
+   [
+    "peanut butter",
+    20,
+    "opt"
+   ],
+   [
+    "cocoa powder",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Slice the {frozen bananas} and let them soften for 5 minutes.",
+   [
+    "Add the {peanut butter}.",
+    "peanut butter"
+   ],
+   [
+    "Add the {cocoa powder}.",
+    "cocoa powder"
+   ],
+   "Blend until smooth like soft-serve and serve immediately."
+  ],
+  "variants": [
+   {
+    "name": "Banana Nice Cream",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Chocolate Strawberries",
+  "aliases": [
+   "chocolate strawberries",
+   "chocolate covered strawberries",
+   "chocolate dipped strawberries"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 35,
+   "taste": "sweet",
+   "meals": [
+    "dessert",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "strawberries",
+    250,
+    "req"
+   ],
+   [
+    "dark chocolate",
+    100,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Melt the {dark chocolate} in a bowl over simmering water.",
+   "Dip the {strawberries} halfway into the melted {dark chocolate}.",
+   "Lay on baking paper and chill for 20 minutes until set."
+  ],
+  "variants": [
+   {
+    "name": "Chocolate Strawberries",
+    "aliases": []
+   }
+  ]
+ }
+]

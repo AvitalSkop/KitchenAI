@@ -1,0 +1,835 @@
+{
+  "Classic Pancakes": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Banana Pancakes": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Blueberry Pancakes": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Banana Oat Pancakes": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Plain Omelette": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Cheese Omelette": {
+    "flavors": [],
+    "textures": []
+  },
+  "Spinach Omelette": {
+    "flavors": [],
+    "textures": []
+  },
+  "Mushroom Omelette": {
+    "flavors": [],
+    "textures": []
+  },
+  "Ham and Cheese Omelette": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tomato Herb Omelette": {
+    "flavors": [
+      "herby"
+    ],
+    "textures": []
+  },
+  "Scrambled Eggs": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Scrambled Eggs on Toast": {
+    "flavors": [],
+    "textures": []
+  },
+  "Classic Shakshuka": {
+    "flavors": [],
+    "textures": []
+  },
+  "Shakshuka with Feta": {
+    "flavors": [],
+    "textures": []
+  },
+  "Green Shakshuka": {
+    "flavors": [],
+    "textures": []
+  },
+  "Classic French Toast": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": []
+  },
+  "Banana French Toast": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": []
+  },
+  "Classic Overnight Oats": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Peanut Butter Overnight Oats": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Berry Overnight Oats": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Banana Oatmeal": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": []
+  },
+  "Apple Cinnamon Oatmeal": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": []
+  },
+  "Chia Pudding": {
+    "flavors": [],
+    "textures": [
+      "creamy",
+      "soft"
+    ]
+  },
+  "Strawberry Banana Smoothie": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Mango Smoothie": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Green Smoothie": {
+    "flavors": [],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Peanut Butter Banana Smoothie": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Berry Smoothie": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Berry Yogurt Parfait": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Yogurt with Honey and Walnuts": {
+    "flavors": [],
+    "textures": []
+  },
+  "Classic Avocado Toast": {
+    "flavors": [],
+    "textures": []
+  },
+  "Avocado Toast with Egg": {
+    "flavors": [],
+    "textures": []
+  },
+  "Avocado Tomato Toast": {
+    "flavors": [],
+    "textures": []
+  },
+  "Breakfast Burrito": {
+    "flavors": [],
+    "textures": []
+  },
+  "Homemade Granola": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Chocolate Brownies": {
+    "flavors": [
+      "chocolatey"
+    ],
+    "textures": []
+  },
+  "Banana Bread": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Apple Crumble": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Berry Crumble": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Chocolate Chip Cookies": {
+    "flavors": [
+      "chocolatey"
+    ],
+    "textures": []
+  },
+  "Oatmeal Raisin Cookies": {
+    "flavors": [],
+    "textures": [
+      "chewy"
+    ]
+  },
+  "Peanut Butter Cookies": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": []
+  },
+  "Blueberry Muffins": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Banana Muffins": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "soft"
+    ]
+  },
+  "Chocolate Mug Cake": {
+    "flavors": [
+      "chocolatey"
+    ],
+    "textures": []
+  },
+  "Yogurt Cake": {
+    "flavors": [],
+    "textures": []
+  },
+  "Rice Pudding": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": [
+      "creamy",
+      "soft"
+    ]
+  },
+  "Sweet Crepes": {
+    "flavors": [],
+    "textures": []
+  },
+  "Ham and Cheese Crepes": {
+    "flavors": [],
+    "textures": []
+  },
+  "Baked Apples": {
+    "flavors": [],
+    "textures": []
+  },
+  "Banana Nice Cream": {
+    "flavors": [
+      "fruity"
+    ],
+    "textures": [
+      "creamy",
+      "smooth"
+    ]
+  },
+  "Chocolate Strawberries": {
+    "flavors": [
+      "chocolatey"
+    ],
+    "textures": []
+  },
+  "Classic Grilled Cheese": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Tomato Grilled Cheese": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Ham and Cheese Toastie": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tuna Mayo Sandwich": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tuna Melt": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tuna Salad": {
+    "flavors": [
+      "tangy"
+    ],
+    "textures": []
+  },
+  "Peanut Butter Banana Sandwich": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": []
+  },
+  "Peanut Butter and Jelly Sandwich": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": []
+  },
+  "Egg Salad Sandwich": {
+    "flavors": [],
+    "textures": []
+  },
+  "Hummus Veggie Wrap": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chicken Wrap": {
+    "flavors": [],
+    "textures": []
+  },
+  "Cheese Quesadilla": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chicken Quesadilla": {
+    "flavors": [],
+    "textures": []
+  },
+  "Black Bean Quesadilla": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tomato Bruschetta": {
+    "flavors": [
+      "garlicky"
+    ],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Greek Salad": {
+    "flavors": [],
+    "textures": []
+  },
+  "Caprese Salad": {
+    "flavors": [
+      "herby"
+    ],
+    "textures": []
+  },
+  "Israeli Salad": {
+    "flavors": [
+      "tangy"
+    ],
+    "textures": []
+  },
+  "Pasta Salad": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chickpea Salad": {
+    "flavors": [
+      "tangy"
+    ],
+    "textures": []
+  },
+  "Coleslaw": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Quinoa Salad": {
+    "flavors": [],
+    "textures": []
+  },
+  "Classic Fruit Salad": {
+    "flavors": [
+      "tangy",
+      "fruity"
+    ],
+    "textures": []
+  },
+  "Tropical Fruit Salad": {
+    "flavors": [
+      "tangy",
+      "fruity"
+    ],
+    "textures": []
+  },
+  "Classic Hummus": {
+    "flavors": [
+      "tangy"
+    ],
+    "textures": [
+      "creamy",
+      "smooth"
+    ]
+  },
+  "Roasted Red Pepper Hummus": {
+    "flavors": [
+      "tangy"
+    ],
+    "textures": [
+      "creamy",
+      "smooth"
+    ]
+  },
+  "Falafel": {
+    "flavors": [
+      "herby"
+    ],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Guacamole": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tzatziki": {
+    "flavors": [],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Baba Ganoush": {
+    "flavors": [],
+    "textures": []
+  },
+  "Peanut Butter Energy Balls": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": [
+      "chewy"
+    ]
+  },
+  "Date Energy Balls": {
+    "flavors": [
+      "nutty"
+    ],
+    "textures": [
+      "chewy"
+    ]
+  },
+  "Roasted Chickpeas": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Pasta Pomodoro": {
+    "flavors": [
+      "herby"
+    ],
+    "textures": []
+  },
+  "Penne Arrabbiata": {
+    "flavors": [
+      "spicy"
+    ],
+    "textures": []
+  },
+  "Pasta Carbonara": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Stovetop Mac and Cheese": {
+    "flavors": [],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Baked Mac and Cheese": {
+    "flavors": [],
+    "textures": []
+  },
+  "Pesto Pasta": {
+    "flavors": [
+      "herby"
+    ],
+    "textures": []
+  },
+  "Chicken Pesto Pasta": {
+    "flavors": [
+      "herby"
+    ],
+    "textures": []
+  },
+  "Spaghetti Aglio e Olio": {
+    "flavors": [
+      "spicy",
+      "garlicky"
+    ],
+    "textures": []
+  },
+  "Spaghetti Bolognese": {
+    "flavors": [],
+    "textures": []
+  },
+  "Lentil Bolognese": {
+    "flavors": [],
+    "textures": []
+  },
+  "Creamy Mushroom Pasta": {
+    "flavors": [],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Peanut Noodles": {
+    "flavors": [
+      "tangy",
+      "nutty"
+    ],
+    "textures": []
+  },
+  "Garlic Soy Noodles": {
+    "flavors": [
+      "garlicky",
+      "umami"
+    ],
+    "textures": []
+  },
+  "Egg Fried Rice": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Vegetable Fried Rice": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Chicken Fried Rice": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Mushroom Risotto": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Pea Risotto": {
+    "flavors": [],
+    "textures": [
+      "creamy"
+    ]
+  },
+  "Chicken Stir-Fry": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Tofu Vegetable Stir-Fry": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Beef and Broccoli": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Shrimp Stir-Fry": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Vegetable Stir-Fry": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Chickpea Curry": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chicken Curry": {
+    "flavors": [],
+    "textures": []
+  },
+  "Vegetable Curry": {
+    "flavors": [],
+    "textures": []
+  },
+  "Red Lentil Dal": {
+    "flavors": [],
+    "textures": []
+  },
+  "Burrito Bowl": {
+    "flavors": [],
+    "textures": []
+  },
+  "Vegetable Couscous": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tomato Soup": {
+    "flavors": [],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Lentil Soup": {
+    "flavors": [],
+    "textures": []
+  },
+  "Vegetable Soup": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chicken Noodle Soup": {
+    "flavors": [],
+    "textures": []
+  },
+  "Pumpkin Soup": {
+    "flavors": [],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Potato Soup": {
+    "flavors": [],
+    "textures": [
+      "smooth"
+    ]
+  },
+  "Beef Tacos": {
+    "flavors": [],
+    "textures": []
+  },
+  "Black Bean Tacos": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chicken Tacos": {
+    "flavors": [],
+    "textures": []
+  },
+  "Fish Tacos": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chili con Carne": {
+    "flavors": [
+      "spicy"
+    ],
+    "textures": []
+  },
+  "Vegetarian Bean Chili": {
+    "flavors": [
+      "spicy"
+    ],
+    "textures": []
+  },
+  "Roast Chicken and Potatoes": {
+    "flavors": [],
+    "textures": []
+  },
+  "Sheet Pan Chicken and Vegetables": {
+    "flavors": [],
+    "textures": []
+  },
+  "Chicken Schnitzel": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Baked Salmon": {
+    "flavors": [],
+    "textures": []
+  },
+  "Pan-Seared Salmon": {
+    "flavors": [],
+    "textures": []
+  },
+  "Teriyaki Salmon": {
+    "flavors": [
+      "umami"
+    ],
+    "textures": []
+  },
+  "Baked Lemon Cod": {
+    "flavors": [],
+    "textures": []
+  },
+  "Garlic Butter Shrimp": {
+    "flavors": [
+      "garlicky"
+    ],
+    "textures": []
+  },
+  "Meatballs in Tomato Sauce": {
+    "flavors": [],
+    "textures": []
+  },
+  "Pan-Seared Steak": {
+    "flavors": [],
+    "textures": []
+  },
+  "Sausages and Mash": {
+    "flavors": [],
+    "textures": []
+  },
+  "Stuffed Peppers": {
+    "flavors": [],
+    "textures": []
+  },
+  "Mashed Potatoes": {
+    "flavors": [
+      "mild"
+    ],
+    "textures": [
+      "creamy",
+      "soft"
+    ]
+  },
+  "Roast Potatoes": {
+    "flavors": [],
+    "textures": [
+      "crunchy"
+    ]
+  },
+  "Potato Pancakes": {
+    "flavors": [],
+    "textures": []
+  },
+  "Baked Potato with Cheese": {
+    "flavors": [],
+    "textures": []
+  },
+  "Roasted Vegetables": {
+    "flavors": [],
+    "textures": []
+  },
+  "Ratatouille": {
+    "flavors": [],
+    "textures": []
+  },
+  "Spinach and Feta Frittata": {
+    "flavors": [],
+    "textures": []
+  },
+  "Potato Frittata": {
+    "flavors": [],
+    "textures": []
+  },
+  "Tofu Scramble": {
+    "flavors": [],
+    "textures": []
+  },
+  "Margherita Pizza": {
+    "flavors": [],
+    "textures": []
+  },
+  "Pita Pizza": {
+    "flavors": [],
+    "textures": []
+  }
+}

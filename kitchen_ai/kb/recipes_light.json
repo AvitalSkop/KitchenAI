@@ -1,0 +1,1983 @@
+[
+ {
+  "family": "Grilled Cheese",
+  "aliases": [
+   "grilled cheese",
+   "grilled cheese sandwich",
+   "cheese toastie",
+   "toastie"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bread",
+    2,
+    "req"
+   ],
+   [
+    "cheddar cheese",
+    60,
+    "sub",
+    "melting_cheese"
+   ],
+   [
+    "butter",
+    15,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Spread the {butter} on the outside of the {bread} slices.",
+   "Put the {cheddar cheese} between the slices.",
+   "FILL",
+   "Fry in a pan over medium heat for 3 minutes per side until golden and melted."
+  ],
+  "variants": [
+   {
+    "name": "Classic Grilled Cheese",
+    "aliases": [
+     "plain grilled cheese"
+    ]
+   },
+   {
+    "name": "Tomato Grilled Cheese",
+    "aliases": [
+     "grilled cheese with tomato",
+     "cheese and tomato toastie"
+    ],
+    "extra": [
+     [
+      "tomatoes",
+      1,
+      "sub",
+      "fresh_tomato"
+     ]
+    ],
+    "fill": {
+     "FILL": "Add the sliced {tomatoes} on top of the {cheddar cheese}."
+    }
+   },
+   {
+    "name": "Ham and Cheese Toastie",
+    "aliases": [
+     "ham and cheese sandwich",
+     "croque",
+     "ham & cheese toastie"
+    ],
+    "extra": [
+     [
+      "ham",
+      50,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Add the {ham} on top of the {cheddar cheese}."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Tuna Sandwich",
+  "aliases": [
+   "tuna sandwich",
+   "tuna mayo sandwich"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned tuna",
+    120,
+    "req"
+   ],
+   [
+    "mayonnaise",
+    30,
+    "sub",
+    "creamy_tuna_binder"
+   ],
+   [
+    "bread",
+    2,
+    "req"
+   ],
+   [
+    "lettuce",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Drain the {canned tuna}.",
+   "Mix the {canned tuna} with the {mayonnaise}, salt and pepper.",
+   [
+    "Lay a few {lettuce} leaves on one slice.",
+    "lettuce"
+   ],
+   "Spread the {canned tuna} between the {bread} slices and cut in half."
+  ],
+  "variants": [
+   {
+    "name": "Tuna Mayo Sandwich",
+    "aliases": [
+     "tuna salad sandwich"
+    ]
+   },
+   {
+    "name": "Tuna Melt",
+    "aliases": [
+     "tuna melt sandwich"
+    ],
+    "method": "stovetop",
+    "total": 15,
+    "active": 15,
+    "base": [
+     [
+      "canned tuna",
+      120,
+      "req"
+     ],
+     [
+      "mayonnaise",
+      30,
+      "sub",
+      "creamy_tuna_binder"
+     ],
+     [
+      "bread",
+      2,
+      "req"
+     ],
+     [
+      "cheddar cheese",
+      40,
+      "sub",
+      "melting_cheese"
+     ],
+     [
+      "butter",
+      10,
+      "sub",
+      "cooking_fat"
+     ]
+    ],
+    "steps": [
+     "Drain the {canned tuna} and mix with the {mayonnaise}.",
+     "Spread the {canned tuna} on half of the {bread}, top with the {cheddar cheese} and close with the remaining {bread}.",
+     "Spread the {butter} on the outside.",
+     "Fry over medium heat for 3-4 minutes per side until melted and golden."
+    ]
+   }
+  ]
+ },
+ {
+  "family": "Tuna Salad",
+  "aliases": [
+   "tuna salad"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned tuna",
+    240,
+    "req"
+   ],
+   [
+    "cucumbers",
+    1,
+    "opt"
+   ],
+   [
+    "tomatoes",
+    2,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ],
+   [
+    "lettuce",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Drain the {canned tuna}.",
+   "Chop the {tomatoes}.",
+   [
+    "Chop the {cucumbers}.",
+    "cucumbers"
+   ],
+   [
+    "Finely slice the {onions}.",
+    "onions"
+   ],
+   [
+    "Tear the {lettuce} into a bowl.",
+    "lettuce"
+   ],
+   "Combine everything with the {canned tuna}.",
+   "Dress with the {olive oil}, juice of the {lemons}, salt and pepper."
+  ],
+  "variants": [
+   {
+    "name": "Tuna Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Peanut Butter Sandwich",
+  "aliases": [
+   "peanut butter sandwich",
+   "pb sandwich"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 5,
+   "total": 5,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bread",
+    2,
+    "req"
+   ],
+   [
+    "peanut butter",
+    30,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Spread the {peanut butter} on the {bread} slices.",
+   "FILL",
+   "Close the sandwich and cut in half."
+  ],
+  "variants": [
+   {
+    "name": "Peanut Butter Banana Sandwich",
+    "aliases": [
+     "pb banana sandwich",
+     "peanut butter and banana sandwich"
+    ],
+    "extra": [
+     [
+      "bananas",
+      1,
+      "req"
+     ],
+     [
+      "honey",
+      10,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Slice the {bananas} over one slice.",
+      [
+       "Drizzle with {honey}.",
+       "honey"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Peanut Butter and Jelly Sandwich",
+    "aliases": [
+     "pb&j",
+     "pbj",
+     "peanut butter and jam sandwich",
+     "pb and j"
+    ],
+    "extra": [
+     [
+      "jam",
+      25,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Spread the {jam} on the other slice."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Egg Salad Sandwich",
+  "aliases": [
+   "egg salad sandwich",
+   "egg mayo sandwich",
+   "egg sandwich"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 20,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "mayonnaise",
+    25,
+    "sub",
+    "creamy_tuna_binder"
+   ],
+   [
+    "bread",
+    2,
+    "req"
+   ],
+   [
+    "mustard",
+    5,
+    "opt"
+   ],
+   [
+    "spring onions",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Boil the {eggs} for 10 minutes, then cool in cold water and peel.",
+   "Mash the {eggs} with the {mayonnaise}, salt and pepper.",
+   [
+    "Stir in the {mustard}.",
+    "mustard"
+   ],
+   [
+    "Add the sliced {spring onions}.",
+    "spring onions"
+   ],
+   "Spread between the {bread} slices."
+  ],
+  "variants": [
+   {
+    "name": "Egg Salad Sandwich",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Wrap",
+  "aliases": [
+   "wrap",
+   "wraps"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "flour tortillas",
+    1,
+    "sub",
+    "tortillas"
+   ]
+  ],
+  "steps": [
+   "FILL",
+   "Roll the {flour tortillas} up tightly and cut in half."
+  ],
+  "variants": [
+   {
+    "name": "Hummus Veggie Wrap",
+    "aliases": [
+     "hummus wrap",
+     "veggie wrap",
+     "vegetable wrap"
+    ],
+    "base": [
+     [
+      "flour tortillas",
+      1,
+      "sub",
+      "tortillas"
+     ],
+     [
+      "cucumbers",
+      1,
+      "req"
+     ],
+     [
+      "carrots",
+      1,
+      "req"
+     ],
+     [
+      "spinach",
+      20,
+      "opt"
+     ],
+     [
+      "plain yogurt",
+      40,
+      "sub",
+      "creamy_dairy"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Spread the {plain yogurt} over the {flour tortillas}.",
+      "Add the sliced {cucumbers} and grated {carrots}.",
+      [
+       "Add the {spinach}.",
+       "spinach"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Chicken Wrap",
+    "aliases": [
+     "chicken tortilla wrap"
+    ],
+    "method": "stovetop",
+    "active": 20,
+    "total": 20,
+    "extra": [
+     [
+      "chicken breast",
+      120,
+      "sub",
+      "chicken"
+     ],
+     [
+      "lettuce",
+      1,
+      "opt"
+     ],
+     [
+      "tomatoes",
+      1,
+      "opt"
+     ],
+     [
+      "mayonnaise",
+      15,
+      "opt"
+     ],
+     [
+      "vegetable oil",
+      10,
+      "sub",
+      "frying_oil"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Slice the {chicken breast} and fry in the {vegetable oil} for 8 minutes until cooked through.",
+      [
+       "Spread the {mayonnaise} on the {flour tortillas}.",
+       "mayonnaise"
+      ],
+      "Add the {chicken breast}.",
+      [
+       "Add shredded {lettuce}.",
+       "lettuce"
+      ],
+      [
+       "Add sliced {tomatoes}.",
+       "tomatoes"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Quesadilla",
+  "aliases": [
+   "quesadilla",
+   "quesadillas"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "flour tortillas",
+    2,
+    "sub",
+    "tortillas"
+   ],
+   [
+    "cheddar cheese",
+    60,
+    "sub",
+    "melting_cheese"
+   ]
+  ],
+  "steps": [
+   "FILL_1",
+   "Lay half of the {flour tortillas} in a dry pan and cover with the {cheddar cheese}.",
+   "FILL_2",
+   "Top with the remaining {flour tortillas}.",
+   "Cook over medium heat for 2-3 minutes per side until crisp and melted, then cut into wedges."
+  ],
+  "variants": [
+   {
+    "name": "Cheese Quesadilla",
+    "aliases": [
+     "plain quesadilla"
+    ]
+   },
+   {
+    "name": "Chicken Quesadilla",
+    "aliases": [
+     "chicken quesadillas"
+    ],
+    "active": 20,
+    "total": 20,
+    "extra": [
+     [
+      "chicken breast",
+      100,
+      "sub",
+      "chicken"
+     ],
+     [
+      "vegetable oil",
+      10,
+      "sub",
+      "frying_oil"
+     ],
+     [
+      "bell peppers",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL_1": [
+      "Slice the {chicken breast} and fry in the {vegetable oil} until cooked through.",
+      [
+       "Add the sliced {bell peppers} for the last 3 minutes.",
+       "bell peppers"
+      ]
+     ],
+     "FILL_2": "Scatter the {chicken breast} over the {cheddar cheese}."
+    }
+   },
+   {
+    "name": "Black Bean Quesadilla",
+    "aliases": [
+     "bean quesadilla"
+    ],
+    "extra": [
+     [
+      "black beans",
+      100,
+      "sub",
+      "canned_beans"
+     ],
+     [
+      "sweetcorn",
+      50,
+      "opt"
+     ],
+     [
+      "ground cumin",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL_1": [
+      "Roughly mash the {black beans}.",
+      [
+       "Season with {ground cumin}.",
+       "ground cumin"
+      ]
+     ],
+     "FILL_2": [
+      "Spread the {black beans} over the {cheddar cheese}.",
+      [
+       "Add the {sweetcorn}.",
+       "sweetcorn"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Bruschetta",
+  "aliases": [
+   "bruschetta",
+   "tomato bruschetta"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bread",
+    4,
+    "req"
+   ],
+   [
+    "tomatoes",
+    3,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "garlic",
+    1,
+    "opt"
+   ],
+   [
+    "basil",
+    5,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Toast the {bread} in a dry pan until crisp.",
+   [
+    "Rub the toast with the cut side of the halved {garlic}.",
+    "garlic"
+   ],
+   "Dice the {tomatoes} and mix with half the {olive oil}, salt and pepper.",
+   [
+    "Tear in the {basil}.",
+    "basil"
+   ],
+   "Spoon the {tomatoes} onto the toast and drizzle with the remaining {olive oil}."
+  ],
+  "variants": [
+   {
+    "name": "Tomato Bruschetta",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Greek Salad",
+  "aliases": [
+   "greek salad",
+   "horiatiki"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack",
+    "side"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "tomatoes",
+    2,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "cucumbers",
+    1,
+    "req"
+   ],
+   [
+    "feta cheese",
+    100,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "bell peppers",
+    1,
+    "opt"
+   ],
+   [
+    "dried oregano",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    30,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Chop the {tomatoes} and {cucumbers} into chunks.",
+   [
+    "Thinly slice the {onions}.",
+    "onions"
+   ],
+   [
+    "Slice the {bell peppers}.",
+    "bell peppers"
+   ],
+   "Place in a bowl and top with the {feta cheese}.",
+   [
+    "Sprinkle with {dried oregano}.",
+    "dried oregano"
+   ],
+   "Dress with the {olive oil}, salt and pepper."
+  ],
+  "variants": [
+   {
+    "name": "Greek Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Caprese Salad",
+  "aliases": [
+   "caprese",
+   "caprese salad",
+   "insalata caprese"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "snack",
+    "side"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "tomatoes",
+    2,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "mozzarella",
+    125,
+    "req"
+   ],
+   [
+    "basil",
+    10,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "req"
+   ],
+   [
+    "balsamic vinegar",
+    10,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Slice the {tomatoes} and {mozzarella}.",
+   "Alternate them on a plate.",
+   [
+    "Tuck the {basil} leaves between them.",
+    "basil"
+   ],
+   "Drizzle with the {olive oil} and season.",
+   [
+    "Finish with a little {balsamic vinegar}.",
+    "balsamic vinegar"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Caprese Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Chopped Salad",
+  "aliases": [
+   "chopped salad",
+   "israeli salad",
+   "tomato cucumber salad",
+   "cucumber tomato salad"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "side",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "tomatoes",
+    2,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "cucumbers",
+    2,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "parsley",
+    5,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ]
+  ],
+  "steps": [
+   "Dice the {tomatoes} and {cucumbers} finely.",
+   [
+    "Finely chop the {onions}.",
+    "onions"
+   ],
+   [
+    "Chop the {parsley}.",
+    "parsley"
+   ],
+   "Toss with the {olive oil}, juice of the {lemons}, salt and pepper."
+  ],
+  "variants": [
+   {
+    "name": "Israeli Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Pasta Salad",
+  "aliases": [
+   "pasta salad",
+   "cold pasta salad"
+  ],
+  "defaults": {
+   "servings": 3,
+   "active": 15,
+   "total": 25,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "side"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "pasta",
+    200,
+    "req"
+   ],
+   [
+    "cherry tomatoes",
+    150,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "cucumbers",
+    1,
+    "opt"
+   ],
+   [
+    "feta cheese",
+    80,
+    "opt"
+   ],
+   [
+    "bell peppers",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    40,
+    "req"
+   ],
+   [
+    "white vinegar",
+    15,
+    "sub",
+    "salad_acid"
+   ]
+  ],
+  "steps": [
+   "Boil the {pasta} in salted water until al dente, then rinse under cold water.",
+   "Halve the {cherry tomatoes}.",
+   [
+    "Dice the {cucumbers}.",
+    "cucumbers"
+   ],
+   [
+    "Dice the {bell peppers}.",
+    "bell peppers"
+   ],
+   "Whisk the {olive oil} with the {white vinegar}, salt and pepper.",
+   "Toss everything together.",
+   [
+    "Crumble the {feta cheese} on top.",
+    "feta cheese"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Pasta Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Chickpea Salad",
+  "aliases": [
+   "chickpea salad"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned chickpeas",
+    240,
+    "req"
+   ],
+   [
+    "cucumbers",
+    1,
+    "opt"
+   ],
+   [
+    "tomatoes",
+    2,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "parsley",
+    10,
+    "opt"
+   ],
+   [
+    "olive oil",
+    25,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ]
+  ],
+  "steps": [
+   "Drain and rinse the {canned chickpeas}.",
+   "Chop the {tomatoes}.",
+   [
+    "Dice the {cucumbers}.",
+    "cucumbers"
+   ],
+   [
+    "Finely chop the {onions}.",
+    "onions"
+   ],
+   [
+    "Chop the {parsley}.",
+    "parsley"
+   ],
+   "Toss with the {olive oil}, juice of the {lemons}, salt and pepper."
+  ],
+  "variants": [
+   {
+    "name": "Chickpea Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Coleslaw",
+  "aliases": [
+   "coleslaw",
+   "slaw"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "side"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "cabbage",
+    400,
+    "req"
+   ],
+   [
+    "carrots",
+    2,
+    "req"
+   ],
+   [
+    "mayonnaise",
+    80,
+    "sub",
+    "creamy_tuna_binder"
+   ],
+   [
+    "white vinegar",
+    10,
+    "opt"
+   ],
+   [
+    "sugar",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Finely shred the {cabbage} and grate the {carrots}.",
+   "Mix the {mayonnaise} with salt and pepper.",
+   [
+    "Stir in the {white vinegar}.",
+    "white vinegar"
+   ],
+   [
+    "Stir in the {sugar}.",
+    "sugar"
+   ],
+   "Toss the dressing through the vegetables."
+  ],
+  "variants": [
+   {
+    "name": "Coleslaw",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Quinoa Salad",
+  "aliases": [
+   "quinoa salad",
+   "quinoa bowl"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 30,
+   "taste": "savory",
+   "meals": [
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "quinoa",
+    150,
+    "req"
+   ],
+   [
+    "cucumbers",
+    1,
+    "opt"
+   ],
+   [
+    "cherry tomatoes",
+    150,
+    "sub",
+    "fresh_tomato"
+   ],
+   [
+    "canned chickpeas",
+    120,
+    "opt"
+   ],
+   [
+    "feta cheese",
+    60,
+    "opt"
+   ],
+   [
+    "olive oil",
+    25,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ],
+   [
+    "parsley",
+    10,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Rinse the {quinoa} and simmer in twice its volume of water for 15 minutes, then cool.",
+   "Halve the {cherry tomatoes}.",
+   [
+    "Dice the {cucumbers}.",
+    "cucumbers"
+   ],
+   [
+    "Drain the {canned chickpeas}.",
+    "canned chickpeas"
+   ],
+   [
+    "Chop the {parsley}.",
+    "parsley"
+   ],
+   "Toss everything with the {olive oil}, juice of the {lemons}, salt and pepper.",
+   [
+    "Crumble the {feta cheese} over the top.",
+    "feta cheese"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Quinoa Salad",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Fruit Salad",
+  "aliases": [
+   "fruit salad",
+   "fruit bowl"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "sweet",
+   "meals": [
+    "dessert",
+    "snack",
+    "breakfast"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [],
+  "steps": [
+   "FILL",
+   "Serve chilled."
+  ],
+  "variants": [
+   {
+    "name": "Classic Fruit Salad",
+    "aliases": [
+     "mixed fruit salad"
+    ],
+    "extra": [
+     [
+      "apples",
+      1,
+      "req"
+     ],
+     [
+      "bananas",
+      1,
+      "req"
+     ],
+     [
+      "strawberries",
+      150,
+      "sub",
+      "berries"
+     ],
+     [
+      "oranges",
+      1,
+      "opt"
+     ],
+     [
+      "lemons",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Chop the {apples}, {bananas} and {strawberries}.",
+      [
+       "Segment the {oranges}.",
+       "oranges"
+      ],
+      [
+       "Toss with the juice of the {lemons}.",
+       "lemons"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Tropical Fruit Salad",
+    "aliases": [
+     "mango fruit salad"
+    ],
+    "extra": [
+     [
+      "mangoes",
+      1,
+      "req"
+     ],
+     [
+      "bananas",
+      1,
+      "req"
+     ],
+     [
+      "oranges",
+      1,
+      "opt"
+     ],
+     [
+      "limes",
+      1,
+      "opt"
+     ],
+     [
+      "mint",
+      3,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Peel and dice the {mangoes} and slice the {bananas}.",
+      [
+       "Segment the {oranges}.",
+       "oranges"
+      ],
+      [
+       "Squeeze over the juice of the {limes}.",
+       "limes"
+      ],
+      [
+       "Scatter with torn {mint}.",
+       "mint"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Hummus",
+  "aliases": [
+   "hummus",
+   "houmous",
+   "humus"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned chickpeas",
+    400,
+    "req"
+   ],
+   [
+    "tahini",
+    60,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ],
+   [
+    "garlic",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    30,
+    "opt"
+   ],
+   [
+    "ground cumin",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Drain the {canned chickpeas}, keeping a little of the liquid.",
+   "Blend the {canned chickpeas} with the {tahini} and the juice of the {lemons}.",
+   [
+    "Add the {garlic}.",
+    "garlic"
+   ],
+   [
+    "Add the {ground cumin}.",
+    "ground cumin"
+   ],
+   "FILL",
+   "Add a splash of water and blend until creamy; season with salt.",
+   [
+    "Drizzle with the {olive oil} to serve.",
+    "olive oil"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Classic Hummus",
+    "aliases": [
+     "plain hummus"
+    ]
+   },
+   {
+    "name": "Roasted Red Pepper Hummus",
+    "aliases": [
+     "red pepper hummus"
+    ],
+    "method": "oven",
+    "active": 15,
+    "total": 40,
+    "extra": [
+     [
+      "bell peppers",
+      1,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Roast the {bell peppers} at 220C for 25 minutes, peel and blend them in."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Falafel",
+  "aliases": [
+   "falafel",
+   "falafels"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 40,
+   "total": 760,
+   "passive": "soak the dried chickpeas for 12 hours",
+   "taste": "savory",
+   "meals": [
+    "main",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "dried chickpeas",
+    250,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "req"
+   ],
+   [
+    "garlic",
+    3,
+    "opt"
+   ],
+   [
+    "parsley",
+    20,
+    "sub",
+    "soft_herb"
+   ],
+   [
+    "ground cumin",
+    4,
+    "req"
+   ],
+   [
+    "vegetable oil",
+    500,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Soak the {dried chickpeas} in plenty of cold water for 12 hours, then drain well (do not cook them).",
+   "Blend the soaked {dried chickpeas} with the {onions}, {parsley}, {ground cumin} and salt into a coarse paste.",
+   [
+    "Blend in the {garlic}.",
+    "garlic"
+   ],
+   "Shape into small balls.",
+   "Deep-fry in the {vegetable oil} at 175C for 3-4 minutes until deep golden."
+  ],
+  "variants": [
+   {
+    "name": "Falafel",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Guacamole",
+  "aliases": [
+   "guacamole",
+   "guac"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "avocados",
+    2,
+    "req"
+   ],
+   [
+    "limes",
+    1,
+    "sub",
+    "citrus"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "tomatoes",
+    1,
+    "opt"
+   ],
+   [
+    "cilantro",
+    5,
+    "opt"
+   ],
+   [
+    "chili peppers",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Mash the {avocados} in a bowl.",
+   [
+    "Finely chop the {onions} and add.",
+    "onions"
+   ],
+   [
+    "Dice the {tomatoes} and add.",
+    "tomatoes"
+   ],
+   [
+    "Finely chop the {chili peppers} and add.",
+    "chili peppers"
+   ],
+   [
+    "Chop the {cilantro} and stir through.",
+    "cilantro"
+   ],
+   "Season with the juice of the {limes} and salt."
+  ],
+  "variants": [
+   {
+    "name": "Guacamole",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Tzatziki",
+  "aliases": [
+   "tzatziki",
+   "cucumber yogurt dip"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "snack",
+    "side"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "plain yogurt",
+    300,
+    "req"
+   ],
+   [
+    "cucumbers",
+    1,
+    "req"
+   ],
+   [
+    "garlic",
+    1,
+    "opt"
+   ],
+   [
+    "mint",
+    5,
+    "opt"
+   ],
+   [
+    "olive oil",
+    10,
+    "opt"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Grate the {cucumbers} and squeeze out the liquid.",
+   "Mix with the {plain yogurt} and a pinch of salt.",
+   [
+    "Add the crushed {garlic}.",
+    "garlic"
+   ],
+   [
+    "Add the chopped {mint}.",
+    "mint"
+   ],
+   [
+    "Add a squeeze of juice from the {lemons}.",
+    "lemons"
+   ],
+   [
+    "Drizzle with {olive oil}.",
+    "olive oil"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Tzatziki",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Baba Ganoush",
+  "aliases": [
+   "baba ganoush",
+   "baba ghanoush",
+   "eggplant dip"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 50,
+   "taste": "savory",
+   "meals": [
+    "snack",
+    "side"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggplant",
+    2,
+    "req"
+   ],
+   [
+    "tahini",
+    40,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "sub",
+    "citrus"
+   ],
+   [
+    "garlic",
+    1,
+    "opt"
+   ],
+   [
+    "olive oil",
+    15,
+    "opt"
+   ],
+   [
+    "parsley",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Prick the {eggplant} and roast whole at 220C for 35 minutes until collapsed.",
+   "Scoop out the flesh and mash with the {tahini}, juice of the {lemons} and salt.",
+   [
+    "Stir in crushed {garlic}.",
+    "garlic"
+   ],
+   [
+    "Drizzle with {olive oil}.",
+    "olive oil"
+   ],
+   [
+    "Sprinkle with chopped {parsley}.",
+    "parsley"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Baba Ganoush",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Energy Balls",
+  "aliases": [
+   "energy balls",
+   "energy bites",
+   "protein balls"
+  ],
+  "defaults": {
+   "servings": 4,
+   "active": 15,
+   "total": 25,
+   "taste": "sweet",
+   "meals": [
+    "snack",
+    "dessert"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "rolled oats",
+    100,
+    "req"
+   ]
+  ],
+  "steps": [
+   "FILL",
+   "Roll into small balls and chill for 10 minutes."
+  ],
+  "variants": [
+   {
+    "name": "Peanut Butter Energy Balls",
+    "aliases": [
+     "peanut butter energy bites",
+     "pb energy balls"
+    ],
+    "extra": [
+     [
+      "peanut butter",
+      80,
+      "sub",
+      "nut_butter"
+     ],
+     [
+      "honey",
+      40,
+      "sub",
+      "liquid_sweetener"
+     ],
+     [
+      "dark chocolate",
+      40,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Mix the {rolled oats}, {peanut butter} and {honey}.",
+      [
+       "Fold in the chopped {dark chocolate}.",
+       "dark chocolate"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Date Energy Balls",
+    "aliases": [
+     "date balls",
+     "date bites"
+    ],
+    "extra": [
+     [
+      "dates",
+      150,
+      "req"
+     ],
+     [
+      "almonds",
+      60,
+      "sub",
+      "nut"
+     ],
+     [
+      "cocoa powder",
+      10,
+      "opt"
+     ],
+     [
+      "shredded coconut",
+      20,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Blend the {dates}, {almonds} and {rolled oats} into a sticky dough.",
+      [
+       "Blend in the {cocoa powder}.",
+       "cocoa powder"
+      ],
+      [
+       "Roll the balls in the {shredded coconut}.",
+       "shredded coconut"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Roasted Chickpeas",
+  "aliases": [
+   "roasted chickpeas",
+   "crispy chickpeas"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 5,
+   "total": 35,
+   "taste": "savory",
+   "meals": [
+    "snack"
+   ],
+   "method": "oven",
+   "scalable": true
+  },
+  "base": [
+   [
+    "canned chickpeas",
+    240,
+    "req"
+   ],
+   [
+    "olive oil",
+    15,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "paprika",
+    2,
+    "opt"
+   ],
+   [
+    "ground cumin",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 200C.",
+   "Drain the {canned chickpeas} and pat them very dry.",
+   "Toss with the {olive oil} and salt.",
+   [
+    "Add the {paprika}.",
+    "paprika"
+   ],
+   [
+    "Add the {ground cumin}.",
+    "ground cumin"
+   ],
+   "Roast for 25-30 minutes, shaking the tray halfway, until crunchy."
+  ],
+  "variants": [
+   {
+    "name": "Roasted Chickpeas",
+    "aliases": []
+   }
+  ]
+ }
+]

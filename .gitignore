@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+*.log
+*.jsonl
+*.zip
+*.patch
+/data_v2*/
+/quality_v2*/
+/quality_llm*/
+/models/
+/checkpoints/

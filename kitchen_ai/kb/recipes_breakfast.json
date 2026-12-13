@@ -1,0 +1,1520 @@
+[
+ {
+  "family": "Pancakes",
+  "aliases": [
+   "pancakes",
+   "pancake",
+   "american pancakes"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 20,
+   "total": 20,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "dessert"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "all-purpose flour",
+    150,
+    "sub",
+    "flour"
+   ],
+   [
+    "milk",
+    250,
+    "sub",
+    "milk"
+   ],
+   [
+    "eggs",
+    1,
+    "req"
+   ],
+   [
+    "sugar",
+    20,
+    "sub",
+    "any_sweetener"
+   ],
+   [
+    "baking powder",
+    8,
+    "req"
+   ],
+   [
+    "butter",
+    20,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Whisk the {all-purpose flour}, {sugar}, {baking powder} and a pinch of salt in a bowl.",
+   "Add the {milk} and {eggs} and whisk into a smooth batter.",
+   "FILL",
+   "Heat a little {butter} in a frying pan over medium heat.",
+   "Pour in small ladles of batter and cook 1-2 minutes per side until golden."
+  ],
+  "variants": [
+   {
+    "name": "Classic Pancakes",
+    "aliases": [
+     "plain pancakes",
+     "buttermilk-style pancakes"
+    ]
+   },
+   {
+    "name": "Banana Pancakes",
+    "aliases": [
+     "banana pancake"
+    ],
+    "extra": [
+     [
+      "bananas",
+      1,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Mash the {bananas} and stir them into the batter."
+    }
+   },
+   {
+    "name": "Blueberry Pancakes",
+    "aliases": [
+     "blueberry pancake"
+    ],
+    "extra": [
+     [
+      "blueberries",
+      100,
+      "sub",
+      "berries"
+     ]
+    ],
+    "fill": {
+     "FILL": "Fold the {blueberries} into the batter."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Banana Oat Pancakes",
+  "aliases": [
+   "oat pancakes",
+   "2-ingredient pancakes"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 15,
+   "total": 15,
+   "taste": "sweet",
+   "meals": [
+    "breakfast"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bananas",
+    1,
+    "req"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "rolled oats",
+    40,
+    "req"
+   ],
+   [
+    "vegetable oil",
+    5,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "ground cinnamon",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Blend or mash the {bananas}, {eggs} and {rolled oats} into a thick batter.",
+   [
+    "Stir in the {ground cinnamon}.",
+    "ground cinnamon"
+   ],
+   "Heat the {vegetable oil} in a non-stick pan over medium heat.",
+   "Cook small pancakes for about 2 minutes per side."
+  ],
+  "variants": [
+   {
+    "name": "Banana Oat Pancakes",
+    "aliases": [
+     "banana oat pancakes"
+    ]
+   }
+  ]
+ },
+ {
+  "family": "Omelette",
+  "aliases": [
+   "omelette",
+   "omelet",
+   "omelettes"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "breakfast",
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggs",
+    3,
+    "req"
+   ],
+   [
+    "butter",
+    10,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Beat the {eggs} with a pinch of salt and pepper.",
+   "FILL_1",
+   "Heat the {butter} in a non-stick pan over medium heat.",
+   "Pour in the {eggs} and cook gently, pulling the edges in, until almost set.",
+   "FILL_2",
+   "Fold the omelette in half and serve."
+  ],
+  "variants": [
+   {
+    "name": "Plain Omelette",
+    "aliases": [
+     "plain omelet",
+     "simple omelette",
+     "egg omelette"
+    ]
+   },
+   {
+    "name": "Cheese Omelette",
+    "aliases": [
+     "cheese omelet"
+    ],
+    "extra": [
+     [
+      "cheddar cheese",
+      30,
+      "sub",
+      "melting_cheese"
+     ]
+    ],
+    "fill": {
+     "FILL_2": "Sprinkle the {cheddar cheese} over one half."
+    }
+   },
+   {
+    "name": "Spinach Omelette",
+    "aliases": [
+     "spinach omelet"
+    ],
+    "extra": [
+     [
+      "spinach",
+      40,
+      "sub",
+      "leafy_greens"
+     ],
+     [
+      "feta cheese",
+      30,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL_1": "Wilt the {spinach} in the pan for 1 minute, then set aside.",
+     "FILL_2": [
+      "Scatter the wilted {spinach} over one half.",
+      [
+       "Crumble the {feta cheese} on top.",
+       "feta cheese"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Mushroom Omelette",
+    "aliases": [
+     "mushroom omelet"
+    ],
+    "extra": [
+     [
+      "mushrooms",
+      80,
+      "req"
+     ],
+     [
+      "cheddar cheese",
+      20,
+      "opt"
+     ]
+    ],
+    "active": 15,
+    "total": 15,
+    "fill": {
+     "FILL_1": "Slice the {mushrooms} and fry them in a little of the fat for 4 minutes, then set aside.",
+     "FILL_2": [
+      "Spoon the {mushrooms} over one half.",
+      [
+       "Add the {cheddar cheese}.",
+       "cheddar cheese"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Ham and Cheese Omelette",
+    "aliases": [
+     "ham & cheese omelette",
+     "ham and cheese omelet"
+    ],
+    "extra": [
+     [
+      "ham",
+      50,
+      "req"
+     ],
+     [
+      "cheddar cheese",
+      30,
+      "sub",
+      "melting_cheese"
+     ]
+    ],
+    "fill": {
+     "FILL_2": "Scatter the {ham}, chopped, and the {cheddar cheese} over one half."
+    }
+   },
+   {
+    "name": "Tomato Herb Omelette",
+    "aliases": [
+     "tomato omelette",
+     "tomato omelet"
+    ],
+    "extra": [
+     [
+      "tomatoes",
+      1,
+      "sub",
+      "fresh_tomato"
+     ],
+     [
+      "parsley",
+      5,
+      "sub",
+      "soft_herb"
+     ]
+    ],
+    "fill": {
+     "FILL_1": "Dice the {tomatoes} and chop the {parsley}.",
+     "FILL_2": "Scatter the {tomatoes} and herbs over one half."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Scrambled Eggs",
+  "aliases": [
+   "scrambled eggs",
+   "scrambled egg"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "breakfast"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "butter",
+    10,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "milk",
+    15,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "FILL_1",
+   "Beat the {eggs} with salt and pepper.",
+   [
+    "Whisk in the {milk}.",
+    "milk"
+   ],
+   "Melt the {butter} in a pan over low heat.",
+   "Add the {eggs} and stir slowly until softly set.",
+   "FILL_2"
+  ],
+  "variants": [
+   {
+    "name": "Scrambled Eggs",
+    "aliases": [
+     "plain scrambled eggs"
+    ],
+    "fill": {
+     "FILL_2": "Serve immediately."
+    }
+   },
+   {
+    "name": "Scrambled Eggs on Toast",
+    "aliases": [
+     "eggs on toast",
+     "scrambled eggs with toast"
+    ],
+    "extra": [
+     [
+      "bread",
+      2,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL_1": "Toast the {bread}.",
+     "FILL_2": "Pile the {eggs} onto the toast."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Shakshuka",
+  "aliases": [
+   "shakshuka",
+   "shakshouka",
+   "eggs in tomato sauce"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 30,
+   "taste": "savory",
+   "meals": [
+    "breakfast",
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "eggs",
+    4,
+    "req"
+   ],
+   [
+    "canned tomatoes",
+    400,
+    "req"
+   ],
+   [
+    "onions",
+    1,
+    "opt"
+   ],
+   [
+    "bell peppers",
+    1,
+    "opt"
+   ],
+   [
+    "garlic",
+    2,
+    "opt"
+   ],
+   [
+    "paprika",
+    3,
+    "opt"
+   ],
+   [
+    "ground cumin",
+    2,
+    "opt"
+   ],
+   [
+    "olive oil",
+    20,
+    "sub",
+    "frying_oil"
+   ]
+  ],
+  "steps": [
+   "Heat the {olive oil} in a deep frying pan.",
+   [
+    "Soften the chopped {onions} for 5 minutes.",
+    "onions"
+   ],
+   [
+    "Add the sliced {bell peppers} and cook 5 minutes more.",
+    "bell peppers"
+   ],
+   [
+    "Stir in the {garlic}.",
+    "garlic"
+   ],
+   [
+    "Add the {paprika}.",
+    "paprika"
+   ],
+   [
+    "Add the {ground cumin}.",
+    "ground cumin"
+   ],
+   "Pour in the {canned tomatoes} and simmer for 10 minutes.",
+   "FILL",
+   "Make wells in the sauce and crack in the {eggs}.",
+   "Cover and cook for 6-8 minutes until the whites are set."
+  ],
+  "variants": [
+   {
+    "name": "Classic Shakshuka",
+    "aliases": [
+     "red shakshuka"
+    ]
+   },
+   {
+    "name": "Shakshuka with Feta",
+    "aliases": [
+     "feta shakshuka"
+    ],
+    "extra": [
+     [
+      "feta cheese",
+      80,
+      "req"
+     ]
+    ],
+    "fill": {
+     "FILL": "Crumble the {feta cheese} into the sauce."
+    }
+   },
+   {
+    "name": "Green Shakshuka",
+    "aliases": [
+     "spinach shakshuka"
+    ],
+    "base": [
+     [
+      "eggs",
+      4,
+      "req"
+     ],
+     [
+      "spinach",
+      200,
+      "sub",
+      "leafy_greens"
+     ],
+     [
+      "zucchini",
+      1,
+      "opt"
+     ],
+     [
+      "garlic",
+      2,
+      "opt"
+     ],
+     [
+      "onions",
+      1,
+      "opt"
+     ],
+     [
+      "feta cheese",
+      60,
+      "opt"
+     ],
+     [
+      "olive oil",
+      20,
+      "sub",
+      "frying_oil"
+     ]
+    ],
+    "total": 25,
+    "steps": [
+     "Heat the {olive oil} in a deep frying pan.",
+     [
+      "Soften the chopped {onions}.",
+      "onions"
+     ],
+     [
+      "Add the grated {zucchini} and cook 4 minutes.",
+      "zucchini"
+     ],
+     [
+      "Add the {garlic}.",
+      "garlic"
+     ],
+     "Add the {spinach} and cook until wilted, about 3 minutes.",
+     "Make wells and crack in the {eggs}.",
+     "Cover and cook 6-8 minutes until the whites are set.",
+     [
+      "Crumble the {feta cheese} on top.",
+      "feta cheese"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "family": "French Toast",
+  "aliases": [
+   "french toast",
+   "eggy bread"
+  ],
+  "defaults": {
+   "servings": 2,
+   "active": 15,
+   "total": 15,
+   "taste": "sweet",
+   "meals": [
+    "breakfast"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bread",
+    4,
+    "req"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "milk",
+    120,
+    "sub",
+    "milk"
+   ],
+   [
+    "ground cinnamon",
+    2,
+    "opt"
+   ],
+   [
+    "sugar",
+    10,
+    "opt"
+   ],
+   [
+    "butter",
+    20,
+    "sub",
+    "cooking_fat"
+   ]
+  ],
+  "steps": [
+   "Whisk the {eggs} and {milk} in a shallow dish.",
+   [
+    "Whisk in the {ground cinnamon}.",
+    "ground cinnamon"
+   ],
+   [
+    "Whisk in the {sugar}.",
+    "sugar"
+   ],
+   "Dip the {bread} in the mixture, one slice at a time.",
+   "Fry in the {butter} over medium heat until golden on both sides.",
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Classic French Toast",
+    "aliases": [
+     "cinnamon french toast"
+    ],
+    "fill": {
+     "FILL": "Serve warm."
+    }
+   },
+   {
+    "name": "Banana French Toast",
+    "aliases": [
+     "french toast with banana"
+    ],
+    "extra": [
+     [
+      "bananas",
+      1,
+      "req"
+     ],
+     [
+      "maple syrup",
+      30,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Top with the sliced {bananas}.",
+      [
+       "Drizzle with {maple syrup}.",
+       "maple syrup"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Overnight Oats",
+  "aliases": [
+   "overnight oats",
+   "overnight oatmeal"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 5,
+   "total": 485,
+   "passive": "overnight in the fridge (at least 8 hours)",
+   "taste": "sweet",
+   "meals": [
+    "breakfast"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "rolled oats",
+    50,
+    "req"
+   ],
+   [
+    "milk",
+    120,
+    "sub",
+    "milk"
+   ],
+   [
+    "plain yogurt",
+    60,
+    "opt"
+   ],
+   [
+    "honey",
+    15,
+    "sub",
+    "liquid_sweetener"
+   ]
+  ],
+  "steps": [
+   "Mix the {rolled oats}, {milk} and {honey} in a jar.",
+   [
+    "Stir in the {plain yogurt}.",
+    "plain yogurt"
+   ],
+   "FILL_1",
+   "Cover and refrigerate overnight.",
+   "FILL_2"
+  ],
+  "variants": [
+   {
+    "name": "Classic Overnight Oats",
+    "aliases": [
+     "plain overnight oats"
+    ],
+    "fill": {
+     "FILL_2": "Stir and serve cold."
+    }
+   },
+   {
+    "name": "Peanut Butter Overnight Oats",
+    "aliases": [
+     "pb overnight oats"
+    ],
+    "extra": [
+     [
+      "peanut butter",
+      20,
+      "req"
+     ],
+     [
+      "bananas",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL_1": "Swirl in the {peanut butter}.",
+     "FILL_2": [
+      "Stir and serve cold.",
+      [
+       "Top with sliced {bananas}.",
+       "bananas"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Berry Overnight Oats",
+    "aliases": [
+     "berry oats"
+    ],
+    "extra": [
+     [
+      "mixed berries",
+      80,
+      "sub",
+      "berries"
+     ],
+     [
+      "chia seeds",
+      10,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL_1": [
+      "Fold in the {mixed berries}.",
+      [
+       "Add the {chia seeds}.",
+       "chia seeds"
+      ]
+     ],
+     "FILL_2": "Stir and serve cold."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Oatmeal",
+  "aliases": [
+   "oatmeal",
+   "porridge",
+   "hot oatmeal"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "sweet",
+   "meals": [
+    "breakfast"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "rolled oats",
+    50,
+    "req"
+   ],
+   [
+    "milk",
+    250,
+    "sub",
+    "milk"
+   ]
+  ],
+  "steps": [
+   "Put the {rolled oats} and {milk} in a small pan.",
+   "Bring to a simmer and cook for 5 minutes, stirring, until creamy.",
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Banana Oatmeal",
+    "aliases": [
+     "banana porridge"
+    ],
+    "extra": [
+     [
+      "bananas",
+      1,
+      "req"
+     ],
+     [
+      "honey",
+      10,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Top with the sliced {bananas}.",
+      [
+       "Drizzle with {honey}.",
+       "honey"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Apple Cinnamon Oatmeal",
+    "aliases": [
+     "apple cinnamon porridge",
+     "apple oatmeal"
+    ],
+    "extra": [
+     [
+      "apples",
+      1,
+      "req"
+     ],
+     [
+      "ground cinnamon",
+      2,
+      "req"
+     ],
+     [
+      "brown sugar",
+      10,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Stir in the grated {apples} and {ground cinnamon} and cook 2 minutes more.",
+      [
+       "Sprinkle with {brown sugar}.",
+       "brown sugar"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Chia Pudding",
+  "aliases": [
+   "chia pudding",
+   "chia seed pudding"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 5,
+   "total": 245,
+   "passive": "at least 4 hours in the fridge",
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "dessert",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "chia seeds",
+    30,
+    "req"
+   ],
+   [
+    "milk",
+    200,
+    "sub",
+    "milk"
+   ],
+   [
+    "maple syrup",
+    10,
+    "sub",
+    "liquid_sweetener"
+   ],
+   [
+    "mixed berries",
+    50,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Stir the {chia seeds}, {milk} and {maple syrup} together in a jar.",
+   "Wait 5 minutes and stir again to break up clumps.",
+   "Refrigerate for at least 4 hours.",
+   [
+    "Top with {mixed berries} before serving.",
+    "mixed berries"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Chia Pudding",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Smoothie",
+  "aliases": [
+   "smoothie",
+   "smoothies",
+   "shake"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 5,
+   "total": 5,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bananas",
+    1,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Peel and slice the {bananas}.",
+   "FILL",
+   "Blend until smooth and serve immediately."
+  ],
+  "variants": [
+   {
+    "name": "Strawberry Banana Smoothie",
+    "aliases": [
+     "strawberry smoothie",
+     "banana strawberry smoothie"
+    ],
+    "extra": [
+     [
+      "strawberries",
+      150,
+      "req"
+     ],
+     [
+      "plain yogurt",
+      150,
+      "sub",
+      "creamy_dairy"
+     ]
+    ],
+    "fill": {
+     "FILL": "Add the {strawberries} and {plain yogurt} to the blender with the {bananas}."
+    }
+   },
+   {
+    "name": "Mango Smoothie",
+    "aliases": [
+     "mango banana smoothie"
+    ],
+    "extra": [
+     [
+      "mangoes",
+      1,
+      "req"
+     ],
+     [
+      "milk",
+      150,
+      "sub",
+      "milk"
+     ]
+    ],
+    "fill": {
+     "FILL": "Peel and chop the {mangoes}; add to the blender with the {bananas} and {milk}."
+    }
+   },
+   {
+    "name": "Green Smoothie",
+    "aliases": [
+     "spinach smoothie"
+    ],
+    "extra": [
+     [
+      "spinach",
+      40,
+      "sub",
+      "leafy_greens"
+     ],
+     [
+      "milk",
+      200,
+      "sub",
+      "milk"
+     ],
+     [
+      "apples",
+      1,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Add the {spinach} and {milk} to the blender with the {bananas}.",
+      [
+       "Add the chopped {apples}.",
+       "apples"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Peanut Butter Banana Smoothie",
+    "aliases": [
+     "pb banana smoothie",
+     "peanut butter smoothie"
+    ],
+    "extra": [
+     [
+      "peanut butter",
+      30,
+      "req"
+     ],
+     [
+      "milk",
+      250,
+      "sub",
+      "milk"
+     ],
+     [
+      "honey",
+      10,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Add the {peanut butter} and {milk} to the blender with the {bananas}.",
+      [
+       "Add the {honey}.",
+       "honey"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Berry Smoothie",
+    "aliases": [
+     "mixed berry smoothie",
+     "blueberry smoothie"
+    ],
+    "extra": [
+     [
+      "mixed berries",
+      150,
+      "sub",
+      "berries"
+     ],
+     [
+      "plain yogurt",
+      100,
+      "opt"
+     ],
+     [
+      "milk",
+      150,
+      "sub",
+      "milk"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Add the {mixed berries} and {milk} to the blender with the {bananas}.",
+      [
+       "Add the {plain yogurt}.",
+       "plain yogurt"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "family": "Yogurt Bowl",
+  "aliases": [
+   "yogurt bowl",
+   "yogurt parfait",
+   "parfait"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 5,
+   "total": 5,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "snack",
+    "dessert"
+   ],
+   "method": "no_cook",
+   "scalable": true
+  },
+  "base": [
+   [
+    "plain yogurt",
+    200,
+    "req"
+   ]
+  ],
+  "steps": [
+   "Spoon the {plain yogurt} into a bowl or glass.",
+   "FILL"
+  ],
+  "variants": [
+   {
+    "name": "Berry Yogurt Parfait",
+    "aliases": [
+     "berry parfait",
+     "yogurt with berries"
+    ],
+    "extra": [
+     [
+      "mixed berries",
+      100,
+      "sub",
+      "berries"
+     ],
+     [
+      "rolled oats",
+      30,
+      "opt"
+     ],
+     [
+      "honey",
+      10,
+      "opt"
+     ]
+    ],
+    "fill": {
+     "FILL": [
+      "Layer with the {mixed berries}.",
+      [
+       "Sprinkle with {rolled oats}.",
+       "rolled oats"
+      ],
+      [
+       "Drizzle with {honey}.",
+       "honey"
+      ]
+     ]
+    }
+   },
+   {
+    "name": "Yogurt with Honey and Walnuts",
+    "aliases": [
+     "greek yogurt with honey",
+     "yogurt honey walnuts"
+    ],
+    "extra": [
+     [
+      "honey",
+      20,
+      "sub",
+      "liquid_sweetener"
+     ],
+     [
+      "walnuts",
+      30,
+      "sub",
+      "nut"
+     ]
+    ],
+    "fill": {
+     "FILL": "Top with the chopped {walnuts} and drizzle with the {honey}."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Avocado Toast",
+  "aliases": [
+   "avocado toast",
+   "avo toast"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 10,
+   "total": 10,
+   "taste": "savory",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "bread",
+    2,
+    "req"
+   ],
+   [
+    "avocados",
+    1,
+    "req"
+   ],
+   [
+    "lemons",
+    1,
+    "opt"
+   ],
+   [
+    "chili flakes",
+    1,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Toast the {bread}.",
+   "Mash the {avocados} with salt and pepper.",
+   [
+    "Squeeze in a little juice from the {lemons}.",
+    "lemons"
+   ],
+   "Spread the {avocados} on the toast.",
+   "FILL",
+   [
+    "Sprinkle with {chili flakes}.",
+    "chili flakes"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Classic Avocado Toast",
+    "aliases": [
+     "plain avocado toast"
+    ]
+   },
+   {
+    "name": "Avocado Toast with Egg",
+    "aliases": [
+     "avocado egg toast",
+     "avocado toast with a fried egg"
+    ],
+    "extra": [
+     [
+      "eggs",
+      1,
+      "req"
+     ],
+     [
+      "vegetable oil",
+      5,
+      "sub",
+      "cooking_fat"
+     ]
+    ],
+    "fill": {
+     "FILL": "Fry the {eggs} in the {vegetable oil} and place on top."
+    }
+   },
+   {
+    "name": "Avocado Tomato Toast",
+    "aliases": [
+     "avocado toast with tomato"
+    ],
+    "extra": [
+     [
+      "tomatoes",
+      1,
+      "sub",
+      "fresh_tomato"
+     ]
+    ],
+    "fill": {
+     "FILL": "Top with the sliced {tomatoes}."
+    }
+   }
+  ]
+ },
+ {
+  "family": "Breakfast Burrito",
+  "aliases": [
+   "breakfast burrito",
+   "breakfast wrap"
+  ],
+  "defaults": {
+   "servings": 1,
+   "active": 15,
+   "total": 15,
+   "taste": "savory",
+   "meals": [
+    "breakfast",
+    "main"
+   ],
+   "method": "stovetop",
+   "scalable": true
+  },
+  "base": [
+   [
+    "flour tortillas",
+    1,
+    "sub",
+    "tortillas"
+   ],
+   [
+    "eggs",
+    2,
+    "req"
+   ],
+   [
+    "cheddar cheese",
+    30,
+    "sub",
+    "melting_cheese"
+   ],
+   [
+    "black beans",
+    60,
+    "opt"
+   ],
+   [
+    "butter",
+    10,
+    "sub",
+    "cooking_fat"
+   ],
+   [
+    "hot sauce",
+    5,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Scramble the {eggs} in the {butter} over low heat.",
+   [
+    "Warm the {black beans} in a small pan.",
+    "black beans"
+   ],
+   "Warm the {flour tortillas} in a dry pan.",
+   "Fill with the {eggs} and {cheddar cheese}.",
+   [
+    "Add the beans.",
+    "black beans"
+   ],
+   [
+    "Add a few drops of {hot sauce}.",
+    "hot sauce"
+   ],
+   "Roll up tightly and serve."
+  ],
+  "variants": [
+   {
+    "name": "Breakfast Burrito",
+    "aliases": []
+   }
+  ]
+ },
+ {
+  "family": "Granola",
+  "aliases": [
+   "granola",
+   "homemade granola"
+  ],
+  "defaults": {
+   "servings": 8,
+   "active": 10,
+   "total": 40,
+   "taste": "sweet",
+   "meals": [
+    "breakfast",
+    "snack"
+   ],
+   "method": "oven",
+   "scalable": false
+  },
+  "base": [
+   [
+    "rolled oats",
+    300,
+    "req"
+   ],
+   [
+    "honey",
+    80,
+    "sub",
+    "liquid_sweetener"
+   ],
+   [
+    "vegetable oil",
+    50,
+    "sub",
+    "frying_oil"
+   ],
+   [
+    "almonds",
+    80,
+    "sub",
+    "nut"
+   ],
+   [
+    "raisins",
+    60,
+    "opt"
+   ],
+   [
+    "ground cinnamon",
+    3,
+    "opt"
+   ]
+  ],
+  "steps": [
+   "Preheat the oven to 160C.",
+   "Mix the {rolled oats} and chopped {almonds} in a bowl.",
+   [
+    "Add the {ground cinnamon}.",
+    "ground cinnamon"
+   ],
+   "Warm the {honey} with the {vegetable oil} and stir into the {rolled oats}.",
+   "Spread on a lined tray and bake for 25 minutes, stirring halfway.",
+   [
+    "Stir in the {raisins} once cooled.",
+    "raisins"
+   ]
+  ],
+  "variants": [
+   {
+    "name": "Homemade Granola",
+    "aliases": []
+   }
+  ]
+ }
+]
